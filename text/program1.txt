@@ -1,0 +1,372 @@
+1acc Never mind.
+1adc About the candy.
+1af0 To get something.
+1b28 I can't say
+1b38 I'm Lee Hui-min
+2c2c Tell me about So-yeong.
+2c44 That electrical room was weird.
+3038 No, I'm not sure.
+304c There should be a way out in Section 2.
+3074 Missing girl? You mean So-yeong's sister?
+30a0 The home ec room fire?
+3e1c It's too dark to see.
+9128 `You cannot leave while holding an item.
+9e58 `You cannot use that item here.
+11ef4 New message.
+18608 {Game saved.
+18a20 Use
+18a28 Split
+18e14 Combine
+18e24 You have no items to use.
+18e48 OK Select
+18e50 CLR Back
+19258 Use
+19260 Split
+196bc Split
+196c8 It can't be split.
+196e0 Combined
+196ec They can't be combined.
+19704 OK
+19b28 You have no messages.
+19f24 Memos
+19f30 Games
+19f44 You have no memos.
+1bfe8 {Game saved.
+20824 {Coins       X %d
+2149c I'll be back!! Heh heh
+27ff8 {No.1
+28000 {No.2
+28008 {No.3
+28010 {No.4
+28018 {No.5
+28034 %dd %dh %dm
+28068 ^Me
+28464 {No.%d
+2847c {%dd %dh %dm
+2848c {%dh %dm
+28498 {%dm
+2af08 1. OK
+2af10 2. Cancel
+2c658 Arrows: move
+2c984 OK: ON/OFF
+2ca00 `The alarm did not stop.
+2f580 Just then!
+30118 I came to give you some candy.
+3013c To give you back the diary you lost...
+310e0 `Got {Memo Pad and Marker Pen
+310f8 `Got {Canned Coffee
+31108 `Got {Ramen
+31114 `Got {Blue Marker Pen x3
+31cb0 Arrows: choose number
+31cc0 OK, number keys: enter
+3379c Left/right: turn dial
+337b0 OK: choose number
+38bf4 Up/down: row   0: end turn
+38c14 OK: take marble
+3be84 * Zoom map
+3be94 Back #
+4180c Enter the password...
+41860 Number keys: enter
+41870 Clear key: correct
+42404 I'm not sure.
+42414 Mr Lee Bong-gu
+42424 Mr Kim Sang-jun
+4265c By the student records office.
+42670 By the electrical room.
+42684 It was So-yeong.
+42694 It was Seong-a.
+454d4 So-yeong, strange?
+454e8 Seong-a, I just...
+4b00c `Got {Memo Pad and Marker Pen
+4b024 `Got {Canned Coffee
+4b034 `Got {Ramen
+4b1b0 `Got {Blue Marker Pen x3
+4e56c It's okay, I'm here...
+4e584 Why are you so obsessed with So-yeong?
+4e828 That's none of your business.
+4e868 Go into the night duty room.
+4e880 Follow Seong-a.
+4fb30 You're really slim...
+4fb60 I was just worried about you...
+51408 *sigh*... What's got into her...
+51420 Seong-a, where are you going?!
+55158 Left/right: move
+55168 OK: choose solution
+56cac Arrows: choose number
+56cbc OK, number keys: enter
+5a08c {%dm
+5a404 {%dd %dh %dm
+5a418 {%dh %dm
+5a460 ^Time
+5a8c8 OK
+5accc 1. OK
+5acd4 2. Cancel
+5acdc Server error.|Please try again later.
+5ad14 Unknown error.
+5b254 Already connected.
+5b284 Connection failed.
+5b29c Sending failed.
+5b2b8 Receiving failed.
+5b2d0 Not initialised (connected).
+5b2f0 Already initialised (connected).
+5b310 Wrong parity bit.
+5b32c Parsing failed.
+5b344 Error. (%d)
+5b3ec Failed.
+5b3fc Internal server error.
+5b414 Circuit network blocked.
+5b434 Wrong range to delete.
+5b450 The file is not on the server.
+5b474 Nothing was processed: the list is empty.
+5b4a8 The file is not on this phone.
+5b4d0 Could not reach the login server.
+5b7f8 Too many users are connected.
+5b820 The upload is too large.$$Largest upload: %d bytes$
+5b860 This file is restricted.
+5b878 This file cannot be uploaded.
+5c264 Processing data. Please wait a moment.
+5c298 Connection failed. Please try again later.
+5c56c Connecting to the server. Please wait.
+5c5a4 {Connecting to the server. Please wait.
+5c5dc The connection was closed. Please try again later.
+5c610 OK
+5c618 {The connection was closed. Please try again later.
+5c64c {Processing data. Please wait a moment.
+5ca40 {You have bought the coins.
+5ca68 {The coins could not be bought. Please try again later.
+5ced0 {Connection failed. Please try again later.
+5cfdc Already connected.
+5d00c Connection failed.
+5d024 Sending failed.
+5d040 Receiving failed.
+5d058 Not initialised (connected).
+5d078 Already initialised (connected).
+5d098 Wrong parity bit.
+5d0b4 Parsing failed.
+5d0cc Error. (%d)
+5d168 Internal gateway error.
+5d184 Could not reach the CP server.
+5d1a4 Too many users are connected at once.
+5d1d4 The phone sent a wrong request.
+5d208 The game has expired. Connecting to WAP.
+5d234 Could not reach the login server.
+5d258 Could not look up your plan.
+5d5b4 Could not buy the plan.
+5d5f4 Could not buy the item.
+62698 Prologue
+626a1 Lobby
+626a6 Men's Toilets
+626b1 Women's Toilets
+626bc Vent
+626c3 Lobby Stairs
+626cc Lobby Landing
+626d9 Home Economics Room
+626e0 Electrical Room
+626e7 Class 2-1
+626f4 Class 2-2
+62701 Class 2-3
+6270e Class 2-4
+6271b Main Office
+62722 Student Records Office
+6272b Corridor 1
+62733 Corridor 2
+6273b End of the Corridor
+62742 Far Stairs
+6274d Far Landing
+6275c Biology Lab
+62763 Music Supplies Room
+6276e Music Room
+62775 Art Room
+6277c Art Supplies Room
+62787 1F Far Landing
+62797 Gym Storage Room
+627a0 Club Room
+627a9 Class 2-5
+627b6 Class 2-6
+627c3 Class 2-7
+627d0 Class 2-8
+627dd Recording Room
+627e4 Broadcasting Room
+627eb Student Department Office
+627f4 Faculty Lounge
+627ff Library
+62806 Science Lab
+6280d Science Supplies Room
+62818 3F Lobby Landing
+62826 Audiovisual Room
+6282f Class 2-9
+6283c Class 2-10
+6284a Class 2-11
+62858 Class 2-12
+62866 Nurse's Office
+6286d Counsellor's Office
+62874 Classroom Door
+6287b Hiding Place
+62884 Faculty Office
+6288b Night Duty Room
+62892 Principal's Office
+62899 Principal's Counselling Room
+628a4 Storeroom
+628a9 Under the Desk
+628b2 In the Cabinet
+628be Meeting Seong-a and Ji-hyeon
+628d0 The Strange Janitor
+628db Talking with Seong-a
+628e8 The Janitor Appears
+628f5 Short Circuit
+62900 Talking with So-yeong
+6290d Frightened Ji-hyeon
+62918 Luring the Spider Ghost
+62925 Seong-a Is Gone Again
+62932 So-yeong Is Gone Again
+6293f Secrets of the School
+6294a Defeating the Tree Ghost
+62957 The School's Past
+62962 Seong-a in the Lobby
+6296d Attack in the Lobby
+62978 To Section 2
+62982 Parting in the Faculty Office
+6298f Night Duty Room (Seong-a)
+629a0 Night Duty Room (So-yeong)
+629b1 The Principal's Office
+629bc The Tape
+629c9 So-yeong and the Tape
+629d4 The Right Way Round (So-yeong)
+629e7 The Right Way Round (Seong-a)
+629fa What the Janitor Did
+62a05 Items
+62a0c Phone
+62a13 Diary
+62a1c Options
+62a22 Blue Marker Pen
+62a2d Wire Cutters
+62a32 Ladder
+62a39 500 Won
+62a3f Wet Rag
+62a48 Broken Mop Handle
+62a53 Mop
+62a5c Metal Amulet
+62a63 Home Ec Room Key
+62a6e Toolbox
+62a77 Nail
+62a7a Gloves
+62a7f Gym Storage Room Key
+62a8c Poison
+62a93 Classroom Keys
+62aa0 Blank Tape
+62aab Cassette Player
+62ab6 CD
+62abf Wood Amulet
+62ac6 Red Solution
+62ad1 Clear Solution
+62adc Yellow Solution
+62ae7 Insect Repellent
+62aee Ramen
+62af3 Recorded Tape
+62b01 Empty Cassette Player
+62b0e Taegeuk Plate
+62b15 Section 1 3F Keys
+62b26 First Aid Kit
+62b2f Bandage Tape
+62b3a Scented Candle
+62b41 Lit Scented Candle
+62b50 Matches
+62b55 Water Amulet
+62b5c Special Coin
+62b67 Canned Coffee
+62b6e Student Department Key
+62b7b Old Video Tape
+62b8c Cassette Tape
+62b99 Crowbar
+62ba1 Clay Doll
+62ba8 Fired Clay Doll
+62bb5 Cooled Clay Doll
+62bc0 Refired Clay Doll
+62bcf Finished Clay Doll
+62bdc Old Cassette Player
+62beb Science Lab Key
+62bf6 Drive Belt
+62bff Remote Control
+62c06 Blue Solution
+62c11 Purple Solution
+62c1c Fire Amulet
+62c23 Art Room Key
+62c2e Earth Amulet
+62c35 Music Room Key
+62c40 Batteries
+62c47 Remote Control [ON]
+62c52 Nurse's Office Key
+62c5d Counsellor's Office Key
+62c68 Memo Pad
+62c6f Clay Doll with a Soul
+62c7e Cracked Earth Amulet
+62c8b Biology Lab Key
+62c96 Green Solution
+62ca1 Bought 500 Won
+62cad Club Room Key
+62cbc Used to save the game in the memo pads in the toilets.
+62cfa Used to cut wire mesh, wire and the like.
+62d2d A ladder used for the building work. With it you can easily reach high places.
+62d7d A 500 won coin for buying things from the school's vending machines.
+62dba A dirty rag used for cleaning. It does not look useful by itself.
+62e06 A useless handle, broken off at one end. It does not look useful by itself.
+62e57 A mop that looks quite useful.
+62e78 A wooden amulet with the character for "Metal" on it.
+62ea5 The key to the home economics room on the 1st floor of Section 1.
+62ed8 A toolbox from the cabinet. Inside are all sorts of tools and a pair of gloves.
+62f2d A thick nail from the toolbox. It is very large, just right for sticking into something and turning.
+62f90 Thick gloves often used in electrical work.
+62fbb The key to the gym storage room on the 2nd floor of Section 1.
+62ff0 A strong acid used for disinfecting.
+63016 The bunch of keys to the school's classrooms.
+6303a A blank tape for making recordings in the broadcasting room.
+6306a A small cassette player with the tape recorded in the broadcasting room.
+6309f An ordinary CD. You need a computer to use it.
+630e5 A wooden amulet with the character for "Wood" on it.
+6310f A red solution. Mix it with another solution to make a new one.
+6315a A clear solution. Mix it with another solution to make a new one.
+631a7 A yellow solution. Mix it with another solution to make a new one.
+631f2 Spray it on yourself to keep insects away.
+63232 Eat it to recover health.
+6325a A tape with something recorded in the broadcasting room.
+6327f A small cassette player, given to every student on the school's anniversary. There is no tape in it.
+632e0 The Taegeuk Plate from the library. They say it drives away ghosts when it reflects moonlight.
+63326 The bunch of keys for the 3rd floor of Section 1.
+6334a A box of all sorts of medicines. It restores your health completely.
+63394 White tape for holding bandages in place. The outside is made of cloth.
+633db A flower candle with a gentle scent of canola. You need matches to light it.
+6342b The lit candle gives off a gentle scent of canola flowers.
+6345e Matches for setting fire to things. They are not enough to light up a room.
+634b3 A wooden amulet with the character for "Water" on it.
+634db A special coin found in a urinal in the men's toilets. It might be useful for something.
+63524 Drink it to recover a little health.
+63551 The key to the student department office on the 2nd floor of Section 2.
+63586 An ordinary video tape. The tape inside is torn, so it cannot be played.
+635dc A cassette tape found in the safe in the principal's office. Put it in a player to hear what is on it.
+6363e An L-shaped iron bar, the kind you see in factories. It should be good for tearing open large pieces of wood.
+6369b A clay figure in the shape of a person. It often comes up in practical art exams.
+636ec A clay doll fired once in the kiln. It may crack unless it is dried somewhere cool.
+63738 A clay doll cooled in the fridge. It may crack unless it is fired again in the kiln.
+63781 A clay doll fired twice in the kiln. It may crack unless it is cooled in water.
+637c4 The finished clay doll seems to have the form of a gentle mother.
+63802 The small cassette player from the broadcasting room. A screw is missing at the back, so it can be taken apart.
+63864 The key to the science lab on the 2nd floor of Section 2.
+63897 A rubber belt, part of a cassette player.
+638c2 A universal remote control for TVs and stereos. It needs batteries.
+6391b A blue solution. Mix it with another solution to make a new one.
+63966 The special solution the senior wrote about. It can melt wood.
+63999 A wooden amulet with the character for "Fire" on it.
+639c1 The key to the art room on the 1st floor of Section 2.
+639f4 A wooden amulet with the character for "Earth" on it.
+63a1e The key to the music room on the 1st floor of Section 2.
+63a51 Small AAA batteries for things like remote controls and cassette players.
+63a92 A remote control with batteries in it. It can switch things on without touching them.
+63ad2 The key to the nurse's office on the 3rd floor of Section 1.
+63b05 The key to the counsellor's office on the 3rd floor of Section 2.
+63b38 A memo pad that lets you save anywhere. You can get one from a vending machine.
+63b8b A clay doll that holds the mother's soul.
+63ba8 A cracked Earth Amulet. It looks dangerous to use.
+63bdd The key to the biology lab on the 1st floor of Section 2.
+63c11 A green solution. Mix it with another solution to make a new one.
+63c5d A 500 won coin bought with cash. It works like any other 500 won coin.
+63ca2 The key to the club room on the 2nd floor of Section 1.

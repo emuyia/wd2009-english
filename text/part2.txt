@@ -1,0 +1,222 @@
+199 What... what happened...? Who on earth was I talking to?
+200 I broke out in goosebumps all over.
+201 Huh? Why is the light on in this classroom?
+202 So-yeong, who was following me, looked towards the classroom and called out to stop me.
+203 Huh? You're right. It was definitely off when we came by earlier.
+204 I said, and pushed at the classroom door.
+205 But it was locked tight and would not open.
+206 It doesn't look like anyone's inside...
+207 Just then I heard someone moving inside the classroom.
+208 `Only then did she come to her senses and look around.
+209 I think someone's in there!
+210 At So-yeong's words, I opened the locked classroom door and went in.
+211 Inside, we looked left and right for any sign of a person.
+212 That's strange... I was sure someone was here...
+213 Kyaaa~!
+214 Suddenly, some unknown force threw So-yeong out of the classroom.
+215 So-yeong!
+216 I shouted after So-yeong, who had been flung outside.
+217 At that moment I heard a chilling sound behind my back.
+218 (Tatatatatak, tatatatatak)
+219 What's that noise?
+220 I searched the classroom but found nothing.
+221 The chilling sound came again.
+222 Gah... What is that?! I have to get out of this classroom!
+223 I ran out of the classroom. So-yeong was sitting slumped in the corridor.
+224 So-yeong, are you all right?
+225 The attack must have been a great shock to her. Her body was trembling slightly.
+226 Yes... I'm fine... I'm just dizzy...
+227 There was no strength in So-yeong's voice.
+228 Here, this is the nurse's office key. I took it from the faculty office.
+229 I'm sorry, but could you go to the nurse's office and get me some medicine for my anaemia?
+230 Okay, just wait here. I'll be right back with it.
+231 I took the nurse's office key from So-yeong and got up.
+232 I need to go to the nurse's office and find So-yeong's medicine.
+233 Got the Nurse's Office Key{
+234 The light was off when I came by earlier...
+235 Is someone there?
+236 I opened the classroom door and went in to see who was there.
+237 That's strange... I was sure someone was here.
+238 Suddenly I heard a chilling sound.
+239 I searched the classroom but found nothing.
+240 Huff... huff... What on earth was that?
+241 I caught my breath, staring at the classroom.
+242 Then I saw someone walking up from the other end of the corridor.
+243 You... Where have you been?
+244 And what was that loud noise just now?
+245 Seong-a, whom I had met by chance in the corridor, did not look glad to see me. She glared at me with suspicion.
+246 You! What are you up to?!
+247 I... It's not like that... Listen to me.
+248 But Seong-a would not listen, and kept snapping at me.
+249 You know something, don't you? Ever since you came, everything's been going wrong! The school! And So-yeong!
+250 When I came closer, Seong-a became hysterical and screamed.
+251 Who are you?! Why did you come to this school?!
+252 I was so taken aback that I could not say a word.
+253 Strange things have been happening since you showed up!
+254 I just want to find the others...
+255 I just...
+256 Fear was written all over Seong-a's face.
+257 I don't know how long it was before Seong-a broke the silence.
+258 We can't just sit around here.
+259 Here. Take this.
+260 In Seong-a's outstretched hand was a small key.
+261 It's the }Counsellor's Office Key{. I took it from the faculty office yesterday.
+262 The counsellor's office? What for?
+263 I once saw a thing called the }Taegeuk Plate{ in the library. It drives away ghosts.
+264 The ghosts in this school must be the souls of those who died unjustly in the Korean War.
+265 To get past those ghosts and out of the school, you'll need the }Taegeuk Plate{.
+266 Then again, even ghosts wouldn't bother with an idiot like you, so there's no need to be scared.
+267 Right... But why would the }Taegeuk Plate{ be in the counsellor's office?
+268 It was stolen from the library, but Ji-yeong said she thought she saw the }Taegeuk Plate{ there while cleaning.
+269 So you go and look for it. I'm going to find Ji-hyeon.
+270 With that, Seong-a walked off down the corridor.
+271 Oh, by the way, have you seen So-yeong?
+272 So-yeong? We split up a while ago. Why?
+273 `N... Never mind. See you later.
+274 Seong-a trailed off, with a meaningful look in her eyes.
+275 Got the {Counsellor's Office Key
+276 You're all the same. The moment anyone mentions So-yeong, your eyes light up. How pathetic...
+277 So-yeong's just playing you for a fool.
+278 What do you mean, playing me for a fool?!
+279 I could not hide my anger at Seong-a's words.
+280 So-yeong's not like other girls.
+281 She likes to be alone, and she wanders all over the school whenever she can.
+282 And she mutters to herself, and when someone notices she acts like she's done something wrong...
+283 Just then, a woman's chilling laughter came from the classroom.
+284 Kyaaa~!!
+285 See?! You... you heard it too, right? A woman crying.
+286 Y... yes...
+287 Fear was written all over Seong-a's face.
+288 That sound... it must be her sister. So-yeong called her up.
+289 I'm sure of it... None of us will ever get out of this school!
+290 Something in Seong-a's face made her look like a person obsessed.
+291 This is the }Counsellor's Office Key{. I took it from the faculty office just now.
+292 I once saw a thing called the }Taegeuk Plate{ in the library. It drives away ghosts.
+293 The ghosts in this school must be the souls of those who died unjustly in the Korean War.
+294 Then again, even ghosts wouldn't bother with an idiot like you, so there's no need to be scared.
+295 Right... But the }Taegeuk Plate{ is in the counsellor's office?
+296 It was stolen from the library, but Ji-yeong said she thought she saw the }Taegeuk Plate{ there while cleaning.
+297 So you go and look for it. I'm going to find Ji-hyeon.
+298 N... Never mind. See you later.
+299 Seong-a trailed off, with a meaningful look in her eyes.
+300 When I left the }counsellor's office` with the Taegeuk Plate, Seong-a was gone from the corridor.
+301 Where did she go now...
+302 Then I felt something on the back of the }Taegeuk Plate` in my hand.
+303 Hm? What's this?
+304 I turned the plate over. Somehow, there was a key stuck to the back.
+305 The }Nurse's Office Key{? How did that get here...
+306 Phew... I'd better stop by the }nurse's office{ and look for something useful.
+307 Got the {Nurse's Office Key
+308 When I left the }nurse's office` with the }first aid kit`, So-yeong was gone from the corridor.
+309 Where did she go? So-yeong...
+310 Holding the }first aid kit`, I could only stare blankly down the empty corridor where So-yeong had been.
+311 I should go to the }counsellor's office{ first and look for something that might help.
+312 Then the tree slowly faded away, as if it had never been there.
+313 What on earth...
+314 But even with the tree gone, there was no sign of So-yeong.
+315 What's that?
+316 A small piece of wood was stuck in the classroom floor where the tree had been.
+317 That's the }wooden amulet{ I saw in the safe in the electrical room, isn't it?
+318 Up close, I could see a large Chinese character for "Wood" carved in the middle of it.
+319 I knew it... I'd better take it with me.
+320 I pulled hard on the amulet in the floor, and it came off with a click.
+321 As soon as the amulet came off, the classroom began to shake violently.
+322 Wh... what's going on?
+323 I have to get outside!
+324 I escaped from the collapsing classroom and caught my breath in the corridor.
+325 But... where did So-yeong go?
+326 I should have come to save her straight away...
+327 Phew... Anyway, I'd better find a way out first.
+328 I said to myself, looking at the amulet in my hand.
+329 Maybe... I need to use an amulet like this on each floor to get anywhere else?
+330 I think I'd better go to the }end of the corridor{.
+331 Got the {Wood Amulet
+332 When the eggs were gone, the hideous tree let out an unearthly scream.
+333 As the tree vanished, So-yeong, who had been hanging behind it, dropped to the classroom floor.
+334 Ugh... What happened?
+335 Where am I...
+336 Only then did she come to her senses and look around.
+337 So-yeong still seemed confused.
+338 Th... that was disgusting! What was that thing?
+339 I don't know either... What on earth...
+340 But a sudden earthquake cut our conversation short.
+341 It's dangerous here. Let's get outside!
+342 We escaped from the collapsing classroom and caught our breath in the corridor.
+343 Phew... So-yeong, are you okay?
+344 She had got out safely, but it seemed So-yeong could not shake off that horrible memory.
+345 What's that in your hand?
+346 In So-yeong's hand was a small piece of wood.
+347 Oh, this... It was lying next to me when I came to.
+348 I picked it up without thinking...
+349 So-yeong handed me the piece of wood. In the middle was carved the Chinese character for "Wood".
+350 I'm sure the strange things happening at this school have something to do with this amulet.
+351 Maybe... we have to use an amulet like this on every floor to get anywhere else?
+352 Hmm... let's go to the }end of the corridor` first.
+353 Ji-hyeon?
+354 At the end of the corridor stood Ji-hyeon, looking pale.
+355 It's you... You scared me.
+356 But why are you alone? Where are So-yeong and Seong-a? They were looking for you...
+357 I don't know. I keep looking for them, but I can't find them anywhere...
+358 Fear was written all over Ji-hyeon's face.
+359 Ji-hyeon, what happened in the lobby earlier?
+360 Ji-hyeon looked puzzled at my question.
+361 The lobby? What do you mean?
+362 What do you mean, what do I mean... Earlier, in the 2nd floor lobby...
+363 Ji-hyeon's answer filled me with dread all over again.
+364 I told her what had happened.
+365 When she had heard it all, Ji-hyeon answered with a grave face.
+366 So... the music teacher's story was true.
+367 The music teacher?
+368 Yes... They say terrible things happened when our school was built.
+369 As soon as the school went up, people from the nearby village began to disappear for no reason.
+370 Rumour has it there was something wrong with the place where the school was built.
+371 They say the school called in feng shui masters and shamans to put it right, but I don't know the details...
+372 I see... But why did you come to school tonight?
+373 So-yeong rang me and asked me to meet her here. When I got here, I ran into Seong-a in the home economics room.
+374 By the way, did you see that thing on the lobby floor?
+375 Ji-hyeon's words reminded me of the }barrier` set into the lobby floor.
+376 Oh, that? I'm not sure, but it looks like the doors between floors only open if you use an }amulet{ on them...
+377 It's as if there are some kind of }barriers{ set up in the school. You know, feng shui, that sort of thing...
+378 Our school... Has something really gone wrong with it?
+379 Ji-hyeon fell into thought again, her face grave.
+380 So where are you going now?
+381 Good question... I think every door out of Section 1 is locked.
+382 There might be a way out through }Section 2{.
+383 I'll keep looking for the others. Let me know if you find a way out.
+384 Say, Ji-hyeon...
+385 Yes?
+386 These strange things happening at school... has anything like this ever happened to you before?
+387 Ji-hyeon answered my question with a guarded look.
+388 Yes... Unusual things have always happened to me.
+389 Ghosts, and things like that...
+390 I sense those things more than other people do. I felt something strange the first time I came to this school.
+391 The music teacher took one look at me and told me I had a rare gift.
+392 Anyway, I'm off.
+393 With that, Ji-hyeon vanished into the darkness of the corridor once more.
+394 Ghosts, huh... Phew... She's not an easy girl to work out...
+395 Right, let's cross over to }Section 2{.
+396 When I came out of the toilets, I saw Seong-a in the lobby.
+397 Seong-a...
+398 I told Ji-hyeon to stay put because it's dangerous... Where has she gone now...
+399 Seong-a looked as if she might burst into tears.
+400 Seong-a, let's go downstairs before the janitor wakes up.
+401 Okay.
+402 First... let's hide in the toilets until the janitor has gone past.
+403 (Click)
+404 As I slipped into the toilets, I heard the janitor's keys in the corridor.
+405 Soon the lobby door opened, and I sensed the janitor coming in.
+406 Please... just... keep walking...
+407 Luckily, he didn't seem to notice me. He shone his torch around the lobby and opened the door to the stairs.
+408 Phew...
+409 The tension left me all at once, and I let out a deep sigh without meaning to.
+410 The janitor heard me, rushed over and pounded on the toilet door.
+411 No! Please!
+412 I grabbed the door and hung on with all my strength.
+413 The janitor pulled the handle once more. When the door didn't open, he began to back away.
+414 Oh no! He's going to take a run-up and break it down!
+415 I looked around the toilets.
+416 But it only reminded me that there was nowhere to run.
+417 Please! Anyone! Help me!
+418 Please! Save me!!
+419 (Craaash!)
+420 Just then a strong earthquake hit the lobby. I heard glass shatter, then a dull thud.

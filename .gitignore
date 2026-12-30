@@ -1,0 +1,11 @@
+/out/
+__pycache__/
+# Game files
+*.zip
+*.daf
+*.mod
+*.wmr
+*.mmf
+*.png
+!/korean/pictures/*.png
+DSPDATA

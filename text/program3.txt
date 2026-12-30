@@ -1,0 +1,51 @@
+69c Home Ec Room
+6a4 Electrical Room
+d50 Class 2-1
+d5c Class 2-2
+d68 Class 2-3
+d74 Class 2-4
+d80 Main Office
+d88 Records Office
+2d7b0 Gym Storage Room
+2d7bc Club Room
+2de78 Class 2-5
+2de84 Class 2-6
+2de90 Class 2-7
+2de9c Class 2-8
+2dea8 Broadcasting Room
+2deb0 Recording Room
+39644 Biology Lab
+3964c Art Supplies Room
+39658 Art Room
+39660 Music Room
+39668 Music Supplies Room
+39c58 Science Lab
+39c60 Science Supplies
+39c6c Library
+39c74 Faculty Lounge
+39c80 Student Dept Office
+3a1a4 Audiovisual Room
+3a864 Class 2-9
+3a870 Class 2-10
+3a87c Class 2-11
+3a888 Class 2-12
+3a894 Nurse's Office
+3a89c Counsellor's Office
+3b15c Night Duty Room
+3b164 Faculty Office
+3b16c Counselling Room
+3b178 Principal's Office
+3b180 Lost Property
+3be18 1 <  Section 1, 3F  > 3
+3be2c 1 <  Section 1, 1F  > 3
+3be40 1 <  Section 1, 2F  > 3
+3be54 1 <  3F  > 3
+3be64 1 <  1F  > 3
+3be74 1 <  2F  > 3
+68386 ^> Made by M&M Games||^Game Programmer|{Song Ji Ho|^Game Artist|{Do Sang Hyeon|^Game Design|{Jo Yong Sung|^Game Tester|{Kim Hyoung Kook
+4e83c I was only going to leave some candy...
+4fb40 No... I'm sorry if I upset you...
+2aecc Do you agree to receive text messages about offers from Ntreev?
+5b26c There is no connection.
+5cff4 There is no connection.
+5d5d4 Leaving the payment plan failed.

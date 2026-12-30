@@ -1,0 +1,229 @@
+1462 On the far side of the lobby stood a }vending machine` for the students.
+1463 Ramen is... 1000 won?
+1464 So if I put in some }coins{, I get ramen...
+1465 A chair was standing on one side of the lobby.
+1466 What's this chair doing here...
+1467 A key was lying on the chair.
+1468 Got the {Club Room Key
+1469 Who could have left a key on the chair... Hmm...
+1470 There was dust and cobwebs in every corner of the ceiling.
+1471 The door to Section 2 is locked and will not open.
+1472 On the 2nd floor, too, the vent led somewhere else.
+1473 But I don't think I have any reason to use it again.
+1474 Your progress has been saved.
+1475 To save your progress, I need a {marker pen`.
+1476 I opened the cubicle door. There was enough room for one person to hide.
+1477 A urinal with nothing special about it.
+1478 It smells pretty bad...
+1479 `I opened the cubicle door. There was enough room for one person to hide.
+1480 The vending machine on the wall looked as if nobody had used it for a long time.
+1481 Got the {Ladder.
+1482 I set up the ladder from the 1st floor in the middle of the toilets.
+1483 Now I should be able to reach the window frame.
+1484 It looks like I need something to climb on...
+1485 When I opened the door, a foul stench rose up.
+1486 So it's true that the girls' toilets are dirtier.
+1487 The darkness outside the window gave me a strange feeling.
+1488 I climbed the ladder and took the thing lying on the window frame.
+1489 What on earth is this?
+1490 Got the game {Sudden Attack Pocket
+1491 Looking at the window, I noticed something lying on the frame.
+1492 But I could not reach it.
+1493 I can't reach it, just like that vent...
+1494 It looks like I need something to climb on...
+1495 I tried to go up to the 3rd floor, but some unknown force threw me back.
+1496 I opened the safe. Inside was a dangerous-looking chemical.
+1497 Got {Poison x5
+1498 I stood the fallen chair up.
+1499 I laid the chair on its side.
+1500 A memo was lying on the floor.
+1501 I'd better pick up every memo I find.
+1502 Got the memo {School Ghost Story 2
+1503 A memo was lying on the vaulting horse.
+1504 This might help too.
+1505 Got the memo {Missing Balls
+1506 I picked up the bunch of keys lying on the mat.
+1507 Got the {Classroom Keys
+1508 I could see something lying on top of the mats, but I could not reach it.
+1509 Oh... what's that? It looks like keys...
+1510 Isn't there something I could climb on?
+1511 I looked over the top of the mats once more and saw a small box.
+1512 Got the game {Pangya
+1513 [Hint for the safe combination]
+1514 The digits are the numbers of }baseballs, volleyballs, basketballs and footballs`, in that order.
+1515 In the 4 baskets are }1 baseball, 2 basketballs, 3 volleyballs and 1 football`.
+1516 There seems to be something on top of the mats, but I cannot reach it.
+1517 I cannot reach the top of the mats.
+1518 There does not seem to be anything else useful.
+1519 [The safe is now unlocked.]
+1520 [Wrong combination.]
+1521 On the photograph it says, "Slam the lower drawer shut."
+1522 Does it mean the lower drawer by the window?
+1523 A red solution was standing on the table.
+1524 Got the {Red Solution
+1525 `A clear solution was standing on the table.
+1526 Got the {Clear Solution
+1527 A funny drawer that needs no key.
+1528 When I used the yellow solution, red letters appeared on the photograph.
+1529 A photograph of someone I don't know.
+1530 When I looked closely, I could see something written faintly on the photograph.
+1531 Hey... I think someone wrote something on this photo...
+1532 Isn't there a way to read the faint writing on the photo?
+1533 As the photograph said, I slammed the lower drawer shut. With a clunk, the upper drawer opened.
+1534 Inside the drawer were a can of insect repellent and a memo.
+1535 Got the {Insect Repellent
+1536 Got the memo {School Ghost Story 3
+1537 The drawer only rattled. It would not open.
+1538 [Advice from a science club senior]
+1539 The solution you borrowed today is extremely dangerous, so be careful! It can take off your fingerprints.
+1540 I opened the cabinet. There was enough room for one person to hide.
+1541 The insects flying around the tree look threatening.
+1542 When I used the poison, the egg slowly dissolved away.
+1543 I don't know what it is, but I don't want to touch it.
+1544 I don't know what it is, but I'd rather not touch it.
+1545 The tree ghost was gone, and there was nothing left in the classroom.
+1546 I used the insect repellent. Luckily, the insects that were coming at me backed away.
+1547 I looked around the classroom. Hideous eggs around the giant tree kept spraying out red liquid.
+1548 I'll have to get rid of those eggs before I can get to the tree.
+1549 Shall I check the ghost stories?
+1550 The insects flying around the tree looked very threatening.
+1551 Don't I need something to get rid of those insects?
+1552 I saw the students' lockers at the back of the classroom.
+1553 In the box that every classroom has, there was }1 football`.
+1554 }1 football{, huh... Is this one of the missing balls?
+1555 On the notice board at the front of the classroom were the names of everyone born in January.
+1556 Huh? So-yeong's birthday is }5 January{.
+1557 That's good to know. I'd better write it down.
+1558 Then again... it's March now...
+1559 Got the memo {So-yeong's Birthday
+1560 I saw So-yeong's desk near the middle of the classroom.
+1561 I guess... this candy is no use any more...
+1562 The desks stood in neat rows all over the classroom.
+1563 The desks are narrow and the chairs are uncomfortable...
+1564 Oh, what's that?
+1565 A small }CD` was lying on the desk.
+1566 It looks... kind of important, so I'd better take it.
+1567 A }CD` that looks useless was lying there.
+1568 There did not seem to be anything special about it.
+1569 I saw the students' lockers at the back of the classroom.
+1570 In the box that every classroom has, there were }2 volleyballs`.
+1571 }2 volleyballs{, huh... These must be the balls that weren't handed in.
+1572 On the notice board, in elegant Chinese characters: "Class motto: Seek death and live, seek life and die."
+1573 If you're ready to die, you'll surely live... and if you try to live, you'll surely die...
+1574 The desks have been pushed to the back of the classroom for cleaning.
+1575 Forgetting your indoor shoes and walking on the classroom floor barefoot... It's horrible just to think of it...
+1576 Phew... How long is it going to keep raining...
+1577 All kinds of work by the students was on show on the notice board.
+1578 As I thought, this class is terrible too...
+1579 On one side of the notice board it said, "Class motto: Failure is the mother of success."
+1580 The window was covered in raindrops.
+1581 (Bang bang!)
+1582 Oh! That scared me.
+1583 The desks stood in rows in the middle of the classroom.
+1584 Being alone in a classroom in the dead of night isn't much fun.
+1585 I saw a large stain on one wall of the recording room.
+1586 Is this... blood?!!
+1587 Huff... huff... What on earth was that just now?
+1588 I splashed the rest of the yellow solution on the wall and heard it sizzle.
+1589 (Hisss...)
+1590 Then, with an unearthly shriek, the bloodstain faded away.
+1591 What does that bloodstain... have to do with the girl I saw...
+1592 That girl... She was frightening, but I think there was a deep sadness in her eyes...
+1593 What's this?
+1594 A small game box had suddenly dropped from the ceiling.
+1595 Got the game {Sweet Cake Tycoon
+1596 Through the glass I could see inside the broadcasting room.
+1597 I looked over the floor and found a memo lying there.
+1598 Another school ghost story...
+1599 Got the memo {School Ghost Story 5
+1600 On one side of the broadcasting room were various machines for amplifying sound.
+1601 Oh... isn't this a small cassette player?
+1602 On top of the amplifier was a small cassette player.
+1603 The music playing in here... The tape in the classroom, and this cassette player... Could they all be connected?
+1604 Got the {Empty Cassette Player
+1605 There does not seem to be anything useful.
+1606 I wonder if there's anything useful?
+1607 I used the blank tape to record the song playing in the broadcasting room.
+1608 According to the ghost story, this song has something to do with that girl in the classroom...
+1609 Got the {Recorded Tape
+1610 I saw an open cassette slot beside a mixing desk covered in controls.
+1611 With this recorder, maybe I could record the song that's playing now?
+1612 This equipment looks more expensive than I expected.
+1613 Hm? What's that?
+1614 Wh... who's there?
+1615 Through the window to the recording room, I saw someone walk by.
+1616 Who'd be in the recording room at this hour... Is there someone else here besides us?
+1617 I'd better go into the recording room and check.
+1618 It's laid out just like the 1st floor. It's confusing...
+1619 Anyway, who was that girl I saw earlier?
+1620 When I used the Wood Amulet, a dazzling light swirled around it and it began to glow.
+1621 Then I heard a strange noise from the other side of the door.
+1622 The barrier over the stairs must have lost its power now, right?
+1623 Shall I go up to the 3rd floor now?
+1624 I looked up the stairs and saw a barrier glowing softly on the wall.
+1625 I looked up at the ceiling but found nothing special.
+1626 I opened the switchboard, but inside was just a tangle of wires.
+1627 When I came down to the 2nd floor, I saw someone standing in the darkness.
+1628 So-yeong! Are you okay?
+1629 Yes... I was so scared, I just ran, and I ended up here...
+1630 Okay... Let's hurry and find a way down.
+1631 The extractor fan was whirring away. There was nothing special about it.
+1632 I looked inside the urinal but found nothing special.
+1633 Sneaking into school in the middle of the night to look into urinals... How ridiculous is that...
+1634 On the ceiling shone that special toilet lighting that is said to make you look handsome.
+1635 I don't know why, but I do look handsome in toilet mirrors...
+1636 (Bang bang bang)
+1637 Of course... Coins aren't going to drop out just because I hit it, are they?
+1638 There were sinks on one side of the toilets.
+1639 Come to think of it, my face must be a mess after running around all night.
+1640 Shall I wash it?
+1641 I said, and turned the tap, but no water came out.
+1642 They must turn the water off at night.
+1643 `Rain was still pouring down outside the window.
+1644 Now... it won't be long...
+1645 I looked into the corner of the toilets and saw a coin lying there.
+1646 I could pay for a meal with all the coins I've picked up.
+1647 I searched some more, but there does not seem to be anything useful.
+1648 On the blackboard it says: }"Mr Kim, one of the student council boys has hidden the science lab key.
+1649 It's somewhere in the student department office, so please look for it."`
+1650 So someone hid the }science lab key{ somewhere.
+1651 I picked up the key that had fallen on the desk.
+1652 The science lab key... Why does it feel like I'm following a script someone else wrote?
+1653 Got the {Science Lab Key
+1654 If they had put that much effort into studying...
+1655 `When I pressed the power button on the remote, the CD tray of the stereo opened and something fell to the floor.
+1656 What sort of grudge makes you hide a key in a place like that?
+1657 A portable stereo stood on top of the cabinet.
+1658 Oh... I think there's something inside it.
+1659 I stretched out my hand, but the cabinet was higher than I had thought.
+1660 Hmm... The desk's in the way, I can't climb up on a chair... Can I turn on the stereo without touching it?
+1661 I opened the drawer. Inside were the small cassette player I had seen earlier and a memo.
+1662 A cassette player... and a memo... I'd better take them.
+1663 As I read the memo, I noticed something odd.
+1664 This cassette player... The back is really loose.
+1665 Inside were all sorts of parts.
+1666 Wait a minute... If I take the drive belt from in here and do what the memo says...
+1667 Couldn't I play that tape from the principal's office the right way round?
+1668 I said, staring hard at the cassette player.
+1669 What tape?
+1670 Oh, Seong-a, you came later, so you don't know. Good timing.
+1671 I went to the principal's office earlier and found a really strange recording.
+1672 It was locked away in a safe, so it must have something to do with what's happening at this school.
+1673 Really? Then let's go and listen to it together.
+1674 Got the {Old Cassette Player
+1675 Got the memo {Reverse Playback
+1676 I opened the drawer. Inside were the small cassette player I had seen earlier and a memo.
+1677 This cassette player... The back is really loose.
+1678 Oh... you mean that weird tape in the principal's office?
+1679 Yes. I'm sure what we heard was a tape playing backwards.
+1680 The belt snapped partway through, but if I put this one in the right way round, we might hear the original sound.
+1681 But do we really need to go back there?
+1682 So-yeong did not look pleased at my words.
+1683 No... there's definitely something there... I think we should check it.
+1684 Okay, let's go.
+1685 The drawer was locked and would not open.
+1686 I opened the drawer, but there was nothing that looked useful.
+1687 How can a drawer be this empty... Don't they do any work?
+1688 At the back of the lounge stood a vending machine for the staff.
+1689 I'm a bit hungry. Shall I get something?
+1690 Hmm... It must be broken... I'll have to use a vending machine somewhere else.

@@ -1,0 +1,239 @@
+1944 That's it... the ghost story about the child who plays alone... It must be about this child.
+1945 Looking into the child's blinking eyes, I suddenly felt a wave of pity.
+1946 Okay... The ghost story said it goes away without harming you if you play with it. If I want to get out, I have no choice.
+1947 At the end of the corridor, straight ahead, was a window that filled the air with gloom.
+1948 I think so every time I see it... That window really gives me the creeps...
+1949 The lock has been released.
+1950 Wrong combination.
+1951 On the far side of the lobby stood a }vending machine` for the students.
+1952 So if I put in some }coins{, I can buy things.
+1953 On the floor I saw the remains of the fluorescent light that had fallen from the ceiling.
+1954 The unconscious janitor did not move an inch.
+1955 I'd better run before he wakes up.
+1956 The lobby ceiling looked higher than in other places.
+1957 The extractor fan was whirring away. There was nothing special about it.
+1958 I searched the inside of the extractor fan some more but found nothing special.
+1959 As the note said, I climbed on the toilet and looked inside the extractor fan.
+1960 Oh... I think I can feel something.
+1961 Got the game {Crossword
+1962 I looked at the urinals but found nothing special.
+1963 Do the students have to clean in here too?
+1964 I tried to open the window, but it only rattled and would not open.
+1965 Did they nail it shut?
+1966 `I opened the cubicle door. There was enough room for one person to hide.
+1967 A sanitary pad vending machine, the kind you often see in public toilets.
+1968 I put the }Special Coin` from the Section 1 urinal into the slot and turned the lever.
+1969 Oh... the fake coin really fits!
+1970 I turned the lever all the way. With a click, a piece of paper dropped from the slot at the bottom.
+1971 I unfolded the paper. On it were the puzzling words }"There is a present in the extractor fan."`
+1972 What does this mean? Is it that }extractor fan{ over there?
+1973 I don't get it... but shall I go and check?
+1974 Someone had scribbled something small on the sanitary pad vending machine at the back of the toilets.
+1975 Huh? "This machine only takes }special coins{"?
+1976 Wait... }Special coins{? Does it mean that dirty coin from the toilets in Section 1?
+1977 On the left side of the girls' toilets were the sinks.
+1978 I searched the inside of the extractor fan some more but found nothing special.
+1979 As the note said, I climbed on the toilet and looked inside the extractor fan.
+1980 Unlike in the other toilets, the extractor fan was not turning.
+1981 Is it broken?
+1982 Of course, the window was locked tight and would not open.
+1983 A }blue marker pen` was lying on the desk.
+1984 I know by now how important marker pens are...
+1985 (Riiing~ riiing) `I think I should answer the telephone first.
+1986 I can see a computer the teachers use. But the power is off.
+1987 I looked up at the top of the bookcase and saw a key lying there.
+1988 This must be the spare key to the student department office.
+1989 Got the {Student Department Key
+1990 It is full of files for keeping track of the students.
+1991 I wish they wouldn't judge us by scraps of paper like these...
+1992 Something about the view outside the window moved me.
+1993 What's a coin doing in a place like this?
+1994 I looked all around the window, but there were no more coins.
+1995 On the blackboard it said, }"The principal keeps forgetting, so the hint for his office lock is in the night duty room."`
+1996 Unlike the other computers, this one was switched on.
+1997 A document that looked very important was open, filling the whole screen with dense text.
+1998 I think this is something really important... I'd better print it out.
+1999 I pressed print, and a }printout` came out of the printer behind me.
+2000 That was a really nasty phone call.
+2001 But who was it? Who'd ring here at this hour...
+2002 ???: ..hguoc ..hguoC !em pleh esaelP
+2003 ???: !moor ce emoh eht s'tI !eriF
+2004 ???: em pleh esaelP ..hguoc ..hguoC
+2005 ???: ?ereht enoyna sI !eriF
+2006 (Click)
+2007 I could not stand the chilling voice on the phone any longer, and I hung up.
+2008 Got the {Student's Note
+2009 The printer is connected to the computer.
+2010 There was some }ramen` in the fridge.
+2011 I picked up the }ramen`.
+2012 Got the {Ramen
+2013 I closed the fridge door.
+2014 I put the glowing hot clay doll in the fridge.
+2015 `Then I closed the fridge door.
+2016 After a while I opened the fridge door.
+2017 Got the {Cooled Clay Doll
+2018 The fridge was empty.
+2019 I rummaged through the pile of dusty blankets, and my fingertips touched something.
+2020 What does it mean...
+2021 There are some Chinese characters here. They seem to mean something.
+2022 I'd better write them down.
+2023 Got the memo {Principal's Office Lock
+2024 I don't want to go anywhere near that window, not after seeing that horrible ghost.
+2025 The black dust in the window frame showed just how long it had been since anyone had cleaned.
+2026 How can anyone sleep in a place like this... All I can say is, I'm impressed.
+2027 A chill hung over the floor.
+2028 Can anyone really sleep in here in the middle of winter?
+2029 Wait! If I search the desk, I think I might find something useful...
+2030 I saw a luxurious sofa, just what you would expect in a principal's office.
+2031 Somehow it gives me a bad feeling...
+2032 I opened the drawer of the principal's desk. Among all sorts of papers I saw a map.
+2033 Lucky me, a }map of the whole school{!
+2034 Got the }Full School Map
+2035 The principal's cabinet was full of plaques and certificates.
+2036 I don't think there's anything that stands out...
+2037 When I went back into the principal's office, the mural on the wall had split in two, revealing a hidden space.
+2038 So the noise I heard in the counsellor's office came from this...
+2039 Hmm... I think this is the most suspicious place in the whole school.
+2040 I looked inside and saw an old }video tape` and a }memo`.
+2041 This }tape{ is torn, so I don't think it'll play...
+2042 Is it for something else?
+2043 Got the {Old Video Tape
+2044 Got the memo {Torn Diary
+2045 There was nothing left in the space behind the mural.
+2046 The large }mural` on one side of the principal's office gave the room an air of old-world elegance.
+2047 It does look good... but why does something about it feel... unnatural?
+2048 I pulled out the box hidden behind the blackboard.
+2049 A }game box{...
+2050 Got the game {Pangya
+2051 What is that }button` that appeared behind the blackboard?
+2052 I examined the blackboard again, but nothing happened.
+2053 That's odd.
+2054 On the table in the middle of the counsellor's office was a small }tape player`.
+2055 The principal probably used it... to record his talks with the students...
+2056 (Rrrumble)
+2057 {What's that noise?
+2058 I turned towards the wall. To my surprise, the blackboard was moving.
+2059 Does the blackboard only move when I do?
+2060 Hmm... I have a strong feeling that something's hidden behind that blackboard.
+2061 I pressed the button, but nothing much happened.
+2062 When I pressed the button, I heard a }mysterious noise` outside the counsellor's office.
+2063 What was that? It sounded like it came from the }principal's office{.
+2064 I saw a }memo` lying on the sofa.
+2065 I wonder what's written on it?
+2066 In the memo it said, }"Sir, I have left the spare key to the student department office on top of the faculty office bookcase."`
+2067 The }student department office{... Is that the one on the }2nd floor of Section 2{?
+2068 I might need it, so let's go to the }faculty office{ and get the }student department key{.
+2069 Got the memo {Student Department Spare Key
+2070 I saw a sofa that went well with the plain look of the counsellor's office.
+2071 I saw a sofa that looked soft and comfortable.
+2072 To my surprise, the }video tape` fitted perfectly into the slot.
+2073 With a click, the safe door opened.
+2074 I looked inside the safe. There was a small }cassette tape`.
+2075 What's this }cassette tape{?
+2076 Got the {Cassette Tape
+2077 I noticed a very suspicious safe with no buttons and no keyhole.
+2078 In the middle of the safe was one large slot.
+2079 Do I have to put something in the slot to open it?
+2080 The blackboard moved, and I saw a switch that had been hidden behind it.
+2081 The blackboard moved, and I saw a box that had been hidden behind it.
+2082 In one corner I saw a box for collecting lost property.
+2083 I looked inside the box, but there is nothing that looks useful.
+2084 I put the }crowbar` into the gap in the box and pushed up, and the wood came away nicely.
+2085 Got the {Clay Doll
+2086 Got the memo {Clay Doll Practical Exam
+2087 I tried to force it open, but it was nailed firmly shut.
+2088 I think I could open it if I tore off the top...
+2089 I opened the cabinet. There was enough room for one person to hide.
+2090 (Kyahaha~)
+2091 When I had calmed my pounding heart, I looked up. Inside the cabinet was a }bar`.
+2092 I might need it, so I'd better take it.
+2093 Got the {Crowbar
+2094 (Bang! Bang! Bang!)
+2095 A sudden noise came from the cabinet.
+2096 It sounded as if someone was banging on the door from inside.
+2097 ???: Please let me out...
+2098 ???: I don't know anything.
+2099 I broke out in goosebumps at the sudden sound of a girl's voice.
+2100 A person? A ghost?
+2101 The mournful voice from the cabinet left me confused.
+2102 What do I do?
+2103 Okay, I'll open it!
+2104 I'm saved!
+2105 Aaah!
+2106 Huff... huff... What on earth was that?
+2107 It looks like they keep the lost property in these boxes.
+2108 The same window I had seen so many times by now was here in Section 2 as well.
+2109 At the end of the 3rd floor corridor in Section 2, there was no trace of any barrier.
+2110 So I can go down without using an amulet?
+2111 Phew... I made it inside, but coming to school at night really is scary.
+2112 I should go to So-yeong's desk, leave the candy and get out of here, fast.
+2113 With that, I set off for the 2nd floor, where So-yeong's classroom was.
+2114 Wait... Which class is So-yeong in? Was it 6? Or 7?
+2115 I thought hard, but I could not remember which class So-yeong was in.
+2116 Oh no... The most important thing of all...
+2117 Just then I heard voices from the }corridor door` on the left side of the lobby.
+2118 Who's that? Who'd be at school at this hour...
+2119 Well, that's lucky... I can go and ask them which class So-yeong is in.
+2120 When I went into the toilets, a nasty stench hit me.
+2121 Ugh... That smell's no joke.
+2122 The vent I had climbed into from the ladder was wider than I had expected.
+2123 I looked ahead. On the other side of the smoke, a red light was flashing.
+2124 That must be the electrical room.
+2125 But what's this smoke?
+2126 Ow!! That's hot!
+2127 When I touched the smoke, I felt the heat on my fingertips.
+2128 It looks like steam. I'll have to do something about that first.
+2129 I don't know who made it, but to think there was a secret passage in a place like this...
+2130 Anyway, I'd better hurry and find Seong-a.
+2131 What on... earth...
+2132 With shining letters on the floor and strange stains on the walls, it was a truly ghastly scene.
+2133 First I'll open the }switchboard{ on the left wall and turn off the alarm.
+2134 Huh? What's that? I think there's something in the photocopier.
+2135 I could see a }map` for patrolling the school stuck inside the photocopier.
+2136 A map would come in handy...
+2137 But the lid of the photocopier only rattled. It would not open.
+2138 Is it broken... But what's this?
+2139 A small memo was stuck to the bottom of the photocopier.
+2140 "Power cut off to prevent short circuits in this old building. For enquiries, see the }main office`..."
+2141 So it won't open because the power's off. Shall I go to the main office, then?
+2142 When I reached the end of the corridor, I saw a strange light coming from beside the door.
+2143 I think that's the door to the stairs... What's that light?
+2144 (Kyaaa~!)
+2145 When I arrived in the 2nd floor lobby, I saw someone run into the girls' toilets as if something was chasing them.
+2146 Huh? Isn't that Ji-hyeon?
+2147 What's going on?
+2148 I was worried about Ji-hyeon, who looked desperate, but my feet would not move.
+2149 What do I do... I have to save So-yeong, quickly...
+2150 At the back of the gym storage room I saw something lying }on top of the mats`.
+2151 (Flutter flutter)
+2152 Th... this is...
+2153 The inside of the classroom was hideous beyond words.
+2154 The insects that had been flying around the tree suddenly came at me.
+2155 (Flutter)
+2156 Ugh... Get away!
+2157 Isn't there some way to deal with these insects first?
+2158 When I entered the broadcasting room, I heard soft music playing.
+2159 That song!!
+2160 That's it. It's the song that girl in the classroom was humming.
+2161 But where's it coming from?
+2162 I listened closely. The song was coming from the mixing desk on the left.
+2163 Go back... Go back...
+2164 When I entered the 3rd floor lobby, some strange energy was pouring from the floor.
+2165 This time the place for the amulet was not on a door but on the lobby floor.
+2166 It's just as I thought. I have to use an amulet to get through each of these places.
+2167 So if I use an amulet here, the door to Section 2 will open.
+2168 I said, and tried the central door to Section 2, on the right.
+2169 As I thought, I have to find the amulet that goes here first. Let's search the 3rd floor classrooms.
+2170 The end of the corridor... This is the top floor of Section 1, so the way to Section 2 must be in the lobby...
+2171 I came out of the dark passage into the lobby of Section 2.
+2172 So this is }Section 2{...
+2173 Suddenly the whole school shook, and dust came pouring down...
+2174 The earthquakes... the barriers in this school... and these strange ghosts...
+2175 Something is going on at this school right now, I'm sure of it...
+2176 I said to myself, and looked all around the lobby.
+2177 Shall I go through the corridor door and look somewhere else?
+2178 I opened the toilet door carefully and went in.
+2179 The teachers use the }toilets in Section 2{, so at least they don't smell as bad.
+2180 At the back of the toilets I saw a }memo pad`, just like in Section 1.
+2181 (Riiing~ riiing)
+2182 When I entered the faculty office, an unpleasant ringing began somewhere.

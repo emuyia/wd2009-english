@@ -1,0 +1,199 @@
+0 It's too dark to see anything.
+1 The darkness lifted, and the room came into clear view.
+2 What the... What is this?!
+3 The room was piled high with strange objects and all kinds of disguises.
+4 Hang on...
+5 Something occurred to me, and I took a closer look at the things scattered around the room.
+6 These are... the clothes those ghosts were wearing. No way...
+7 What on earth... Was all of this somebody's doing?
+8 Just then...
+9 Who's there?!
+10 (Heh heh heh)
+11 Don't you "heh heh heh" me. The game's up, mister.
+12 (Hmm?)
+13 The schoolgirl uniform in this cabinet... those wigs... Those ghosts were all you in disguise!
+14 (Ahem...)
+15 And why have you been chasing me around like that?
+16 Not going to answer, huh? Fine. I'm not going to just take it any more either.
+17 With that, I took a pair of white rubber gloves out of my bag and pulled them on.
+18 To my surprise, the janitor looked flustered at the sight of the gloves.
+19 That's right, rubber gloves, the thing you fear most! Now it's my turn to attack.
+20 You can now attack with the OK key.
+21 I opened the door and went in. Late as it was, two girls were standing there...
+22 Oh! You scared me! Don't just jump out at people like that!
+23 He's the one who transferred into our class a while ago.
+24 Well, see you later, Seong-a.
+25 Okay, see you.
+26 And with that, Ji-hyeon left through the corridor door.
+27 Hi, I'm Seong-a.
+28 What's your name?
+29 Haha, that's an unusual name...
+30 So what are you doing at school at this hour?
+31 Don't tell me you came to give So-yeong some candy too?
+32 Honestly, boys...
+33 You know, So-yeong is... Well, actually...
+34 Well, aren't you frosty...
+35 You're not very friendly, are you?
+36 Being that gloomy...
+37 Just then!
+38 (Weeoo~ weeoo~)
+39 A sudden alarm blared through the corridor. Seong-a clutched her ears and began to scream.
+40 Aaah!! That noise... Please, make that noise stop!
+41 You mean the alarm coming from the electrical room?
+42 Yes! The electrical room is locked, but you can get across through the }toilets{! Hurry, please!
+43 First I'll go through the lobby to the }toilets{!
+44 Through the gaps in the bars I could see the corridor.
+45 Oh no!
+46 I saw the janitor beating someone.
+47 So it's true, the janitor really is possessed...
+48 When I came out into the corridor, Seong-a walked up to me with a hand on her chest.
+49 Phew... Why did the alarm go off all of a sudden?
+50 Anyway, thank you.
+51 Seong-a's face looked calm again.
+52 By the way, Seong-a...
+53 Oh... They say this school building was used as a hospital during the Korean War.
+54 There's a rumour that the souls of those who died here wander the school at night. Quite a few students have actually seen them.
+55 So at ten o'clock they lock every door in the school.
+56 But if you go }down the corridor to Section 2{, there should be a way out.
+57 Down the corridor?
+58 Yes. The door to the stairs by the lobby is locked, so you'll have to go up from }the far end of the corridor{, opposite the lobby.
+59 Oh, Seong-a, do you know which class So-yeong is in?
+60 So-yeong? I think she's in }Class 2-6, on the 2nd floor{.
+61 Well, I'm off then.
+62 Oh, and watch out for the }janitor{ who patrols the school.
+63 With that, Seong-a disappeared the other way.
+64 Right... let's go and leave the candy.
+65 Oh, So-yeong?
+66 She's pretty, so she's popular with the boys.
+67 But, you know... People say she's been strange since she lost her sister when }a girl went missing{ at school last year.
+68 There's a rumour that she wanders the school every night looking for her sister...
+69 They say the school never gave her a proper explanation.
+70 Yes. The door to the stairs by the lobby won't open, it's locked. You'll have to go up from }the far end of the corridor{, opposite the lobby.
+71 Oh, and be careful of the }janitor{ who patrols the school.
+72 Who's there?!
+73 I turned at the sudden shout. The janitor was running at me, swinging a bat.
+74 His eyes were no longer those of a sane man.
+75 Fleeing from the janitor, I opened the nearest door and ran inside.
+76 Huff... huff...
+77 So it's true, the janitor really is possessed.
+78 I'd better hide here until he goes away.
+79 Suddenly, someone in the dark touched my shoulder.
+80 Aaah!
+81 Shh... He'll notice us if you make a noise.
+82 The figure that emerged from the dark was Ji-hyeon.
+83 (Ahem...)
+84 (Jingle jangle... jingle jangle...)
+85 When all was quiet, Ji-hyeon sighed and relaxed.
+86 I knew it. Something's wrong with this school.
+87 Something's wrong with the school?
+88 Yes. There was the fire in the home economics room last year, and that girl who went missing not long ago...
+89 Yes, the }home economics room fire{, about this time last year.
+90 A girl sneaked in at night to see the school's ghosts for herself, and she got caught in a fire in the home economics room.
+91 But they say they still don't know what caused it.
+92 And that's not all... There's the janitor chasing us, and the alarm suddenly going off...
+93 Ji-hyeon trailed off. When I looked at her, her eyes were trembling.
+94 Anyway, we have to get out of here, fast.
+95 Ji-hyeon stood up, looking towards the door, and turned to me.
+96 Do you know the way out?
+97 Ji-hyeon looked startled at my question.
+98 You knew about that?
+99 But please don't think So-yeong is strange.
+100 It must have been so hard for her, I'm sure of it...
+101 As she said this, Ji-hyeon's eyes were trembling badly.
+102 Ji-hyeon seemed very worried about So-yeong.
+103 Ji-hyeon looked startled at my answer, but she soon composed herself.
+104 Then try to find a way out. I'm worried about Seong-a, I have to go and see her.
+105 With that, Ji-hyeon carefully checked the corridor and slipped out of the door.
+106 I'd better look for something useful.
+107 First, please find the way to Section 2.
+108 Okay. But where are you going?
+109 I'm worried about Seong-a, so I have to go to her.
+110 I could see a switchboard inside the main office.
+111 Maybe I can turn on the power at the switchboard?
+112 Aaah!
+113 The moment I touched the switchboard, a shock ran through my body.
+114 Ugh... the lights went out... Maybe I can use my }torch{?
+115 Phew... now I can see a little.
+116 (Bzzt... bzzt...)
+117 There's a noise coming from the door...
+118 (Bang!)
+119 Ouch...
+120 Ugh... my head... Oh! So-yeong!
+121 I had run into someone around the corner of the corridor. To my surprise, it was So-yeong.
+122 So-yeong got up and spoke.
+123 You're... I know you...
+124 What are you doing at school at this hour?
+125 I said, and handed So-yeong her diary.
+126 Oh, my diary? You had it. Thank you.
+127 But So-yeong, what brings you to school at this hour?
+128 So-yeong thought about my question with a serious look, but could not bring herself to answer.
+129 Well... I just wanted to check something.
+130 Anyway, if you're done here, you should leave the school quickly.
+131 Strange things happen at this school at night...
+132 Her words left me with an uneasy feeling.
+133 But So-yeong...
+134 But I could not say any more.
+135 I came to school to give you some candy.
+136 Candy? At this hour? Why candy?
+137 Tomorrow is }White Day{... It's a present.
+138 So-yeong looked dumbfounded.
+139 I'm sorry, but I'm not in the mood for jokes right now... Let's talk later.
+140 If you still have things to do here, finish them quickly and leave.
+141 Um, So-yeong...
+142 Some unknown force shook the school violently, and the floor began to heave.
+143 Windows shattered with a shriek, and So-yeong cried out in fright at the earthquake.
+144 When the shaking stopped, the door of }Class 2-5` flew open and something black leapt out.
+145 In an instant the black thing snatched So-yeong and dragged her into the darkness.
+146 Horrified, I shouted So-yeong's name and ran after her into }Class 2-5`.
+147 Inside }Class 2-5`, grotesque tentacles like rotten wood had covered the whole room.
+148 This... this can't be...
+149 I stared at the hideous classroom, but not for long. Swarms of insects came flying out of nowhere and attacked me.
+150 (Whack! Whack!)
+151 I have to get out of this classroom.
+152 What on earth is going on? And what were those black tentacles?
+153 Then I noticed a key lying on the corridor floor.
+154 The gym storage room key? So-yeong must have dropped it...
+155 I should try the }gym storage room` first.
+156 Got the {Gym Storage Room Key
+157 I chased after Ji-hyeon, who had run into the girls' toilets.
+158 Ji-hyeon, what's wrong? Open the door.
+159 No! No! I've had enough!
+160 Ji-hyeon! Open the door! What's the matter?
+161 Ji-hyeon had run inside and locked the door.
+162 Ji-hyeon, it's me. Open up.
+163 *sob*... Stay... away...
+164 Her crying from behind the door was full of fear.
+165 After a while I heard Ji-hyeon's voice. She seemed calmer.
+166 Who's out there?
+167 It's me.
+168 I can't... trust anyone any more... Answer my questions.
+169 I was thrown by Ji-hyeon's unexpected reply.
+170 O... okay.
+171 Where did we first meet today?
+172 Then do you remember who was there with us?
+173 Then what's the name of our music teacher?
+174 Yes... that's right...
+175 Ji-hyeon seemed relieved at my answer.
+176 But... you're not alone, are you?
+177 Puzzled, I answered her.
+178 No, I'm by myself.
+179 Then Ji-hyeon spoke through her tears.
+180 Then... who's that behind you?
+181 Startled, I spun around.
+182 But there was no one behind me.
+183 Hey, stop messing around! Open the door, now!
+184 In a temper, I kicked the toilet door. This time it opened all too easily.
+185 I went in, puzzled, but Ji-hyeon was nowhere to be found.
+186 I checked the toilets all the way to the back, but there was no sign of Ji-hyeon.
+187 What... what happened? Who on earth was I talking to?
+188 Suddenly my whole body broke out in goosebumps.
+189 What are you talking about?! We first met today in front of the electrical room!
+190 Ji-hyeon snapped at me.
+191 Don't frighten me...
+192 Oh, sorry, I got mixed up for a moment.
+193 I knew something was off... How could you not know a teacher's name?
+194 Ji-hyeon's behaviour was starting to annoy me.
+195 Hey! If you don't want to open the door, suit yourself.
+196 I said, and kicked the toilet door.
+197 This time the toilet door opened easily.
+198 Puzzled, I went into the toilets.

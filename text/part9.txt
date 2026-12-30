@@ -1,0 +1,253 @@
+1691 The waste bin is empty.
+1692 {What's that?
+1693 As I came into the lounge, I noticed a wall so badly cracked that it looked ready to collapse.
+1694 Was that the earthquake? Even so, for a wall to crack that easily...
+1695 At the back of the lounge was a bookcase with books for the teachers to read on their breaks.
+1696 There doesn't seem to be anything worth reading...
+1697 On the table were a small memo and a remote control.
+1698 They might be useful, so I'd better take them.
+1699 Got the {Remote Control
+1700 Got the memo {School Ghost Story 6
+1701 I splashed the solution on the wall. White smoke rose up, and the wall began to melt.
+1702 Yes! The wall has melted!
+1703 As the smoke cleared, I could see the library through the hole in the wall.
+1704 Let's get into the library, quickly.
+1705 The cracked wall looked as if it might collapse at any moment.
+1706 Oh... what's this?
+1707 I took a careful look at the wall and saw wooden boards and polystyrene in the cracks.
+1708 The wall between the lounge and the library was only a temporary one, made of wood and polystyrene.
+1709 So that's why it's falling apart so easily.
+1710 Countless books I know nothing about stand on the shelves.
+1711 Books for studying. There does not seem to be anything useful.
+1712 A music stand, the kind you often see in music rooms.
+1713 The door was locked from outside and would not open.
+1714 When I entered the library, Ji-hyeon was hiding between the desks, trembling.
+1715 Ji-hyeon...
+1716 I called Ji-hyeon softly, so that the janitor outside would not hear.
+1717 Who's there?
+1718 Shh! Be quiet.
+1719 I said, covering Ji-hyeon's mouth.
+1720 Ji-hyeon, are you okay?
+1721 With my hand over her mouth, Ji-hyeon nodded and answered with her eyes.
+1722 I think the janitor's still outside, so let's sneak out quietly.
+1723 With that, we made our way to the wall of the faculty lounge.
+1724 Wait. What's that?
+1725 I noticed something lying on the music stand.
+1726 This is... isn't it one of those wooden amulets?
+1727 On the wooden amulet I picked up was a large Chinese character for }"Fire"`.
+1728 We need this to get out, don't we?
+1729 The janitor was still pounding on the door and laughing that unpleasant laugh.
+1730 We have the amulet now, so let's go to the lobby and get down to the 1st floor.
+1731 Got the {Fire Amulet
+1732 When we entered the library, So-yeong was hiding between the bookcases, watching the wall we came through.
+1733 She cried out in surprise when she saw us come through the wall, and ran towards us.
+1734 Yes. The library door is solid, so luckily nothing happened.
+1735 I think the janitor's still outside, so let's sneak out quietly.
+1736 `I noticed something lying on the music stand.
+1737 This is... isn't it one of those amulets?
+1738 On the wooden amulet I picked up was a large Chinese character for }"Fire"`.
+1739 A CCTV camera was mounted on one wall of the science lab.
+1740 That... Who's watching through it?
+1741 All sorts of formulas were written on the blackboard.
+1742 Next to them I saw a memo that looked important.
+1743 Got the memo {Senior's Advice 2
+1744 In the science lab, I noticed all kinds of lab equipment on the tables and a small memo on the blackboard.
+1745 It could be an important clue... I should check the blackboard first.
+1746 I turned on the tap and put the glowing hot clay doll into the sink.
+1747 Phew... The clay doll is finished at last...
+1748 Now that the clay doll is finished, where should I take it?
+1749 Got the {Finished Clay Doll
+1750 An unusual desk, a table and a sink in one.
+1751 I turned the tap, and cool, fresh water came pouring out.
+1752 Everything on the table is set up for all kinds of experiments.
+1753 I've got the solution, so there's nothing left for me to do here...
+1754 Everything on the table is set up for all kinds of experiments.
+1755 I don't think this is the time for leisurely experiments.
+1756 Got the {Purple Solution
+1757 The mixture failed.
+1758 On the shelf was a beaker of red solution.
+1759 Got the {Red Solution
+1760 Apart from the red solution, there was nothing useful.
+1761 There's nothing expensive in here, and yet they put up a camera...
+1762 On the right-hand shelf were beakers of blue solution and clear solution.
+1763 Got the {Blue Solution
+1764 Got the {Clear Solution
+1765 Most of the right-hand shelves were locked and would not open.
+1766 I've got the solutions I need. Shall I go?
+1767 A small memo was lying on the floor.
+1768 Got the memo {Solution Weights
+1769 The curtains were drawn across the window at the back of the science supplies room.
+1770 I bet they've never been washed... Look at all this dust...
+1771 I looked up at the ceiling, but there did not seem to be anything odd about it.
+1772 There are lights but no light switch... Are they always left on in here?
+1773 Why does this window somehow feel more tightly shut than the others?
+1774 When I used the Water Amulet, a dazzling light swirled around it and it began to glow.
+1775 Then, with a click, the central door to Section 2, on the right, unlocked.
+1776 Can I go to Section 2 now?
+1777 On the floor was a fine wooden carving.
+1778 I think this is where the 3rd floor amulet goes.
+1779 Hey, class monitor... It's March, you know...
+1780 Huh? So-yeong's birthday is 5 January...
+1781 The vents on the 3rd floor looked as if they were laid out differently from the other floors.
+1782 The 3rd floor vents seem to lead out to the roof, not to the classrooms.
+1783 The central door to Section 2 seemed to be locked by some unknown force.
+1784 I think it only opens if I use an amulet on the barrier on the floor.
+1785 Unlike on the other floors, the toilets on the 3rd floor had no vent.
+1786 Isn't that a bit strange?
+1787 To save your progress in the memo pad, I need a }marker pen`.
+1788 When can I get out of here...
+1789 I sighed and grumbled out loud without meaning to.
+1790 `That disgusting smell was still rising from the floor.
+1791 A filthy smell rose from the urinal.
+1792 Oh, what's a coin doing in there?
+1793 A 500 won coin was lying in the middle urinal.
+1794 Ah... what a dilemma... Of all the places to drop it... What do I do?
+1795 Oh, whatever...
+1796 I braved the filth and picked the coin out of the urinal.
+1797 Huh? Is this fake money?
+1798 At a glance it looked like a 500 won coin, but up close it was a plastic coin made to look like the real thing.
+1799 I turned the coin over. On the back it said "Special Coin" in big letters.
+1800 Oh... what is this? And after I went and picked it up...
+1801 But you never know, so I'll hold on to it for now.
+1802 I washed the coin from the urinal and put it in my pocket.
+1803 Got the {Special Coin
+1804 I don't really want to open that.
+1805 On the wall was a sanitary pad vending machine for the students.
+1806 Got {500 Won
+1807 The view from the 3rd floor window was utterly still.
+1808 I just want to run out of here...
+1809 The door to the roof is locked. I cannot go that way.
+1810 Let's look for another way.
+1811 A screen that shows the picture from the projector.
+1812 If I use the }PC{ connected to the projector, maybe I can see something?
+1813 Looking at the projector, I remembered the video I had just seen.
+1814 What I saw in there... This school must be hiding some enormous secret.
+1815 When I cracked the password, the projector came on.
+1816 Shall I try the }PC{ now?
+1817 The chairs for students using the audiovisual room. They look very cramped.
+1818 The rest of the school was plainly run-down, but this room looked quite modern.
+1819 When I walked into the audiovisual room, my whole body told me that something was not right.
+1820 It feels... a little too small, somehow.
+1821 Apart from this room, is there anywhere in Section 1 I haven't been yet?
+1822 I used the }CD`, and after a moment light poured from the projector behind the PC.
+1823 I think I have to crack the password before I can use the PC.
+1824 So first I have to crack the password of the PC...
+1825 I cracked the PC's password... What should I try now?
+1826 It looks like the computer connected to the projector.
+1827 I pressed a key, and a small message appeared on the black screen.
+1828 It wants a password?
+1829 What a thing to use for a password... What a creep.
+1830 Anyway, it looks like I can use the }PC{ now.
+1831 The memo said... the senior made the password from somebody's }birthday{...
+1832 I wonder whose...
+1833 I typed in the number }8458`, and suddenly the projector screen rolled up.
+1834 Then, to my amazement, what I had thought was a wall slid open and revealed a }hidden room`.
+1835 What's going on here?
+1836 Beyond the door lay nothing but deep darkness.
+1837 I never thought the rumour was true...
+1838 Shall I go in and see?
+1839 Come to think of it, what are all those }game boxes{ I found for?
+1840 Could they have something to do with this?
+1841 A scented flower candle was burning on the desk.
+1842 I think I should check the school ghost stories first.
+1843 This amulet... It could be the key to Section 2...
+1844 Got the {Water Amulet
+1845 When I saw the scribble on the desk, the ghost story came back to me.
+1846 To think that something like that happened here... It breaks my heart...
+1847 I put the burning candle on the desk, and just like that, the ghost stopped attacking.
+1848 But the unpleasant noise did not stop.
+1849 So the story in that memo was true...
+1850 Somehow, the thing on the ceiling only prowled around the scented candle and did nothing else.
+1851 The spider moved from side to side without leaving its place.
+1852 Now, how do I get rid of that thing?
+1853 The first thing I noticed in the classroom was the big scribble on one of the desks.
+1854 On the edge of the desk, in big letters, it said "Yeong-ju, I'm sorry I couldn't protect you".
+1855 So this was... that girl Yeong-ju's desk...
+1856 Yeong-ju... I think I've heard that name somewhere... Was it one of the school ghost stories?
+1857 The ghost vanished with a hair-raising shriek and dropped something.
+1858 I took a closer look. It was a wooden amulet, like the ones I had seen before.
+1859 Another amulet... And who'd have thought the Taegeuk Plate would really work...
+1860 But at some point the glass in the middle of the Taegeuk Plate had cracked in two.
+1861 Phew... So it wasn't perfect after all...
+1862 The ghost was gone, but an unpleasant feeling still seemed to hang in the classroom.
+1863 A small memo was lying in the middle of the floor.
+1864 What's a memo doing in a place like this?
+1865 Got the memo {The Senior's Obsession
+1866 On the notice board it said, "Class motto: Faith, hope and love."
+1867 The desks in Class 10 had been pushed to one side for cleaning.
+1868 A few classes have their desks pushed to the back. Does each class clean in its own way?
+1869 Oh! Is that a person over there?
+1870 Outside the window I saw someone walking by with an umbrella.
+1871 Should I shout?
+1872 But... if the janitor hears me...
+1873 My painting really is a masterpiece...
+1874 On one side of the notice board it said, "Class motto: Ask ten times and you can't fail."
+1875 I really hate that saying!
+1876 The view from the window looked no different from anywhere else.
+1877 I'm in our classroom every day, but it feels different at night.
+1878 I opened the lockers but found nothing that looked useful.
+1879 Unlike the other classes, this one had no class motto on the wall.
+1880 A fan and fluorescent lights were mounted on the ceiling.
+1881 They said they'd put in air conditioning next year... I wonder if it's true.
+1882 Looking out of the window, I longed to get out of the school as fast as I could.
+1883 The broken glass is sharp. I had better not touch it.
+1884 That's it! In films they put }tape{ on the glass before they break it, so it makes less noise.
+1885 I stuck on the }bandage tape` and drove my elbow into the glass.
+1886 Shards of broken glass scattered across the floor.
+1887 But even with the tape on, the glass was louder than I had expected.
+1888 What's that key for?
+1889 I reached through the broken glass and took the }ramen`, the }coins` and the key.
+1890 On the wooden tag on the keys it said }Section 1, 3rd Floor`.
+1891 This must be the }master key{ for the }3rd floor doors{.
+1892 Got the {Section 1 3F Keys
+1893 Got {500 Won x2
+1894 Got the {Ramen
+1895 Behind the glass of the cabinet I saw all sorts of }medicines` and a }bunch of keys`.
+1896 Of course, the cabinet was firmly locked and would not open.
+1897 Huh... What are coins and ramen doing in there?
+1898 Inside the cabinet I saw two }500 won` coins and some }ramen`.
+1899 I'll have to break the glass to get them out... But if it's too loud, he'll find me...
+1900 I reached through the broken glass and took the }first aid kit` and the }key`.
+1901 Got the {First Aid Kit
+1902 I'll have to break the glass to get the medicine out... But if it's too loud, he'll find me...
+1903 Isn't there some other way?
+1904 When I opened the drawer, a strong }scent of canola flowers` rose from inside.
+1905 So this is what I could smell in the nurse's office.
+1906 I took the half-burnt }scented candle` from the drawer.
+1907 Got the Scented Candle{
+1908 When I came into the nurse's office, the whole room was filled with a sweet smell.
+1909 That smell... Is it canola flowers? But where's it coming from?
+1910 These clothes... This is what the PE teacher always wears...
+1911 I searched the jacket and found some }bandage tape` and a }matchbox`.
+1912 Got the {Bandage Tape
+1913 Got the {Matches
+1914 I saw a sickbed at the back. But there does not seem to be anything useful.
+1915 I can't leave yet, I haven't found any }medicine{ for So-yeong...
+1916 Oh? What memo is this? It looks important, so I'd better keep it.
+1917 Got the memo {The Marble Game
+1918 Where the child had vanished lay a hexagonal piece and a memo.
+1919 This is... isn't it the }Taegeuk Plate{ that went missing from the library?
+1920 Then is this memo about the }Taegeuk Plate{?
+1921 Got the {Taegeuk Plate
+1922 Got the memo {The Mystic Taegeuk Plate
+1923 `I opened the cabinet. There was enough room for one person to hide.
+1924 In the middle of the counsellor's office stood a sofa and a glass table.
+1925 There's always plenty of change down the back of a sofa... But not in this one.
+1926 I looked out of the window. Apart from the rain, there did not seem to be anything special.
+1927 Nobody seemed to have used the air conditioner for a while. There was dust in every corner of it.
+1928 Oh! What's this?
+1929 I saw a square box stuck between the air conditioner and the wall.
+1930 Got the game {The Soldier
+1931 I flipped the switch, but the power did not come on.
+1932 Oh... is the switch broken...
+1933 Rattle rattle
+1934 Oh... why is the door locked all of a sudden?
+1935 I tried to leave the counsellor's office, but somehow the door had locked and would not open.
+1936 (Clatter)
+1937 What's that noise?
+1938 At the back of the counsellor's office crouched the child I had seen on the 1st floor.
+1939 You're... the one from before...
+1940 But this time the child did not startle me and run away.
+1941 Then the child suddenly threw something on the floor.
+1942 Marbles?
+1943 Something flashed through my mind.

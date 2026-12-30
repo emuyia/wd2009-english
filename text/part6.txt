@@ -1,0 +1,186 @@
+1033 Inside the }toolbox` was a pair of multi-purpose }wire cutters`.
+1034 Those would be handy for cutting things like }wire`.
+1035 I picked up the }wire cutters` from the }toolbox`.
+1036 Got the }Wire Cutters
+1037 A }toolbox` used for the building work was lying on the floor.
+1038 I picked up the }ladder` standing on the floor.
+1039 Got the }Ladder
+1040 A }ladder` used for the building work was standing in the middle of the lobby.
+1041 With that I could reach things high up.
+1042 There was a large wooden sign on one wall of the lobby.
+1043 What does it mean...
+1044 This clock looks pretty expensive, doesn't it?
+1045 In the lobby ceiling is a }vent` that connects the }toilets` and the }electrical room`.
+1046 It leads to the }electrical room{...
+1047 To get to the }electrical room`, I should probably examine the }vent` in the }men's toilets`.
+1048 An old, faded fluorescent light was lit on the ceiling.
+1049 The }stairway door` to the 2nd floor is locked and will not open.
+1050 The }central door` to Section 2 is shut tight and will not open.
+1051 I picked up the }wet rag` on top of the urinal.
+1052 Got the }Wet Rag
+1053 There was a }wet rag` on top of the urinal.
+1054 I picked up the }broken handle` standing in the corner.
+1055 Got the }Broken Mop Handle
+1056 In a corner of the toilets was a mop. Nothing was left of it but the }broken handle`.
+1057 That }stick{... It looks like it could be useful.
+1058 I climbed the }ladder` and cut away the }wire mesh` with the }wire cutters`.
+1059 I climbed the }ladder` and shook the }wire mesh`, but it would not come off easily.
+1060 Isn't there a tool that could cut the }wire mesh{?
+1061 I tried to cut the wire mesh with the }wire cutters`, but I could not reach it.
+1062 Isn't there something I could climb on?
+1063 I could see a }vent` leading to the electrical room.
+1064 But I could not reach it, and the }wire mesh` did not look easy to tear off either.
+1065 I'll have to climb on something and cut the }wire mesh{ to get through.
+1066 Got the }Ladder.
+1067 I set up the }ladder` below the }vent`.
+1068 Looking up, I could see the opening of the }vent`.
+1069 If I set up something like a }ladder{, I think I could reach it.
+1070 This }vent` leads to the }electrical room`. I need a }ladder` to reach it.
+1071 Your progress has been }saved`.
+1072 To }save` in the }memo pad`, I need a }marker pen`.
+1073 Outside the window, rain had suddenly begun to pour.
+1074 I have a bad feeling about this.
+1075 I opened the cubicle door. There was enough room for one person to hide.
+1076 There's something... Is that a nasty smell coming up?
+1077 I searched it once more, but there were no coins left.
+1078 If I keep checking all over the place, I might find something better.
+1079 A small marker pen was lying on the radiator in the toilets.
+1080 Why is there a marker pen in a place like this... Shall I take it?
+1081 Maybe I can use this pen to write something in the }memo pad{ in the men's toilets?
+1082 Got the }Blue Marker Pen
+1083 There didn't seem to be anything useful on this side either.
+1084 It's not much different from the men's toilets...
+1085 I saw a sanitary pad vending machine at the back of the toilets.
+1086 Oh! Did someone leave their change behind?
+1087 Got {500 Won x1
+1088 The rain falling quietly outside the window was calming.
+1089 I blocked the leaking steam.
+1090 But it did not look as if it would hold for long.
+1091 Scalding steam was blocking the vent ahead, and I could not get past.
+1092 Maybe I should go back to the }toilets{ and look for something to block it with.
+1093 I turned my head to the left and saw the corridor through a gap.
+1094 Whack! Whack! Whack! Whack!
+1095 I moved to the left side of the vent, where the sound was coming from.
+1096 There were nasty stains here and there.
+1097 The basement is locked. It looks like I cannot go down.
+1098 A small marker pen was lying on the cooking counter in the home economics room.
+1099 Got the {Blue Marker Pen
+1100 A small memo was lying on the floor.
+1101 School... ghost stories?
+1102 This must be the thing that's going around among the students these days.
+1103 Got the memo {School Ghost Story 1
+1104 The home economics room door is now open.
+1105 I tried the door, but it was locked and would not open.
+1106 I think I need a key...
+1107 This vent runs from the toilets to the electrical room.
+1108 A table used in cookery class. There is nothing special about it.
+1109 The clock was pointing at 12 o'clock.
+1110 Will it really work...
+1111 As the memo said, I took down the clock and set it to 12 o'clock.
+1112 Will changing the time on a clock really open the door...
+1113 But I don't have time to worry about that now, so here goes.
+1114 I hung the clock back on the wall, set to its new time.
+1115 The clock on the wall was pointing at exactly 10 o'clock.
+1116 It must be broken...
+1117 There was nothing special about it.
+1118 Among the stains on the electrical room floor, the Chinese character for "Metal" was shining.
+1119 Hm? What's that?
+1120 I pushed the box aside and found a small hole leading to the home economics room.
+1121 Shouldn't I turn off the alarm first?
+1122 Inside the safe I saw a small piece of wood and a key.
+1123 Got the {Metal Amulet
+1124 Got the {Home Ec Room Key
+1125 The safe was locked and would not open.
+1126 There was nothing inside the safe.
+1127 There was no need to touch it for no reason.
+1128 There was a small memo stuck on the switchboard.
+1129 Got the memo {Electrical Work
+1130 On one side of the ceiling I saw the vent that leads to the toilets.
+1131 It was too dark to see outside.
+1132 Strange, ghastly stains covered the ceiling.
+1133 Students' artwork was hanging on the notice board.
+1134 This is terrible...
+1135 I looked under the teacher's desk. There was enough room for one person to hide.
+1136 In the box that every classroom has, there were }3 baseballs`.
+1137 }3 baseballs{, huh...
+1138 On one side of the notice board it said, "Class motto: Honest people succeed!"
+1139 Yeah, right...
+1140 A small memo was lying on the desk.
+1141 Somehow, what's written in this memo feels very important.
+1142 Got the memo {School Ghost Story 4
+1143 There was a gas heater by one wall of the classroom.
+1144 Why put the heater at the back of the classroom? Only the kids at the back get warm...
+1145 Outside the window, it was still raining.
+1146 The students' lockers were at the back of the classroom.
+1147 I opened the lockers, but there did not seem to be anything useful.
+1148 I looked in the box, but there was nothing inside.
+1149 On the notice board it said, "Class motto: Be thankful for all things."
+1150 The desks in Class 2 had been pushed to one side for cleaning.
+1151 They're lined up more neatly than I expected.
+1152 The well-waxed floor was gleaming.
+1153 It was still raining outside.
+1154 Not a single person in sight...
+1155 I saw a coin stuck in a crack in the notice board.
+1156 Huh? It won't come out... What a waste...
+1157 In a cardboard box at the front of the classroom were }2 basketballs`.
+1158 }2 basketballs{, huh... These must be the balls that weren't handed in.
+1159 There was an unusual class motto: "We are watching you."
+1160 A small cassette tape was lying on the desk.
+1161 On the tape it said, }"To record, ask at the broadcasting room"{.
+1162 Got the {Blank Tape
+1163 I picked up the CD lying on the desk.
+1164 What on earth is this... And that girl...
+1165 It looks like a PC disc... Come to think of it, I think there was a PC in the audiovisual room...
+1166 Got the {CD
+1167 It looks like a CD for a PC...
+1168 There were dirty cobwebs all over the classroom ceiling.
+1169 Of course... Nobody ever cleans the ceiling.
+1170 I saw a }CD` lying on a desk at the front of the classroom.
+1171 Did somebody leave it behind?
+1172 Wh... who are you?!
+1173 The girl sitting with her back to me did not answer. She just hummed a song in a small voice.
+1174 And then she slowly turned her neck.
+1175 Aaah!!
+1176 What on earth was that...
+1177 Maybe it has something to do with the }tape{ that was on the left of the desk?
+1178 Who on earth is that girl...
+1179 I don't know why... but I have a feeling the CD on the desk is very important.
+1180 Maybe I should read the }ghost story memos{ to find out how to get rid of that ghost?
+1181 I played the cassette, and soft music filled the classroom.
+1182 At the sound of the music, the girl sitting in the classroom faded away with a faint laugh.
+1183 But somehow I still felt uneasy.
+1184 The students' lockers stood at the back of the classroom.
+1185 Huh? What's this?
+1186 Without thinking, I opened someone's locker and found a small box inside.
+1187 Got the game {Pocket Tennis
+1188 I opened locker after locker but found nothing special.
+1189 I looked out of the window, but I could not see anyone.
+1190 Chairs and desks stood in disorder in the middle of the classroom.
+1191 Have they cleaned in here... or are they about to?
+1192 (Click)
+1193 I flipped the switch up, and the power came back on.
+1194 The switch was broken. To push it up, I would need something }thin and sharp`.
+1195 I don't want to open that again.
+1196 I opened the switchboard and looked inside. The switch was broken.
+1197 Hmm... Maybe I need something }thin and sharp{ to push up the switch?
+1198 With the current running, I could not touch it with my }bare hands`.
+1199 The power has shorted out, so I cannot turn on the lights.
+1200 Judging by its size, the computer was a very old model.
+1201 `I opened the cabinet. There was enough room for one person to hide.
+1202 A small memo was lying on the floor of the student records office.
+1203 Got the memo {The Old Building
+1204 I pressed the power button, and the lid of the photocopier opened.
+1205 Got the {Section 1 Map
+1206 There is no power yet.
+1207 An old-looking photocopier.
+1208 There did not seem to be anything useful.
+1209 A small torch was lying in the drawer.
+1210 A torch? Great. Now I can easily find the light switch in dark places.
+1211 Got the {Torch
+1212 Outside the window there was only thick darkness.
+1213 What's a coin doing here?
+1214 In the cabinet I saw a toolbox with }gloves` stuffed inside.
+1215 Got the {Toolbox
+1216 `I noticed a small box on top of the main office door.
+1217 Got the game }Blue Marble
+1218 There does not seem to be anything useful.

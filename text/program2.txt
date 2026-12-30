@@ -1,0 +1,296 @@
+63cd8 How to Play
+63ce1 Saving
+63cea Combining Items
+63cf5 The Possessed Janitor
+63d02 Reading Memos
+63d0b Entering Rooms
+63d14 Splitting Items
+63d1f Mini Map
+63d26 Using the Torch
+63d31 Friendship
+63d38 Health Bar
+63d43 School Ghost Stories
+63d4c Choices
+63d55 Split, Then Combine
+63d60 Time Attack
+63d69 Ending Pieces
+63d78 Game Boxes
+63d7f Vending Machines
+63d86 Hiding Places
+63d8f Find the amulets hidden on each floor and get safely to the 1st floor of Section 2.|  * key: open the inventory
+63de3 Use a Blue Marker Pen on the memo pads in the toilets to save the game. Call key: quick save (uses a Memo Pad item)
+63e4f Combine two items that go together and you may get a new one. Keys 1 and 3: flick through the items in your bag.
+63ec2 The janitor patrols in a fixed pattern. You can hear his keys when he comes near. The radar in the middle of the screen shows how far away he is.
+63f47 Memos hold information you need to get through the game, so read them. Keys 7 and 9: open memos and messages.
+63faa There is no cursor in the corridors. Use left, right and OK to enter rooms. Locked rooms need a key.
+64020 Split an item and you may get several items out of it.
+6406e You got the map of Section 1. From now on, press the # key to open the mini map and see where you are.
+640cb You got the torch. Turn it on to carry on playing in dark places. [0 key: torch ON/OFF]
+6412f The answers you choose when talking to others change how much they like you. This can lead to a completely different ending.
+641b0 Your health has 3 levels. When it is all gone, the game is over. Eat food to recover health.
+64226 The school ghost stories tell you how to deal with each ghost, so be sure to read them.
+64272 What you do can change the course of the game itself, so choose carefully.
+642d2 Sometimes an item you got by splitting another can be combined with something else.
+6430f In some events, the game is over if you do not solve them in time.
+64367 Ending pieces are hard to collect, but you can swap them with your friends.
+643a2 Collectable items are hidden here and there. Find them all and enter the secret code to reach a hidden place.
+64410 Use the 500 won coins you find to buy items from vending machines.
+64454 When the janitor is chasing you, hide under a teacher's desk, in a cabinet or in the toilets. But be careful! He will find you if he sees you hide.
+644ec Electrical Work
+644f5 School Ghost Story 1
+644ff The Old Building
+6450b Missing Balls
+64516 School Ghost Story 2
+64520 School Ghost Story 3
+6452a School Ghost Story 4
+64534 School Ghost Story 5
+6453e The Senior's Obsession
+64549 The Mystic Taegeuk Plate
+64556 Student's Note
+64565 Principal's Office Lock
+64574 Torn Diary
+64581 Clay Doll Practical Exam
+64590 Reverse Playback
+6459b School Ghost Story 6
+645a5 Senior's Advice 2
+645b1 Solution Weights
+645c0 Mysterious Number
+645cb School Ghost Story 7
+645d5 Torn Diary Page
+645e6 So-yeong's Birthday
+645f3 Student Department Spare Key
+64604 School Ghost Story 8
+6460e The Marble Game
+6461b Mr Kim, the work in the electrical room isn't finished, so things may go wrong. If the siren goes off, look at this and turn the switches to green.
+64693 > Switch A: theft, fire |> Switch B: fire, safe, meter |> Switch C: safe |> Switch D: theft, fire, meter
+64715 [Give Me Back My Head]| At Y Girls' High School, a worker high up on the building site of the new wing dropped some equipment, and it crushed a woman passing below. The foreman knew the building had to be finished at any cost, so with his men he put the body in a steel drum, filled it with cement and hid it.
+64817 But somehow, they never found the woman's head. After that, strange accidents never stopped at the site, and workers began to die. In the end the work was halted.
+6491b Every night there was the chilling sound of tearing paper, and people whispered of a woman's head, floating in the air.
+64949 Mr Kim, the school is old. If the power goes out, use the gloves in the cabinet in the student records office to turn the lights back on.
+649a7 Class monitor! The teacher can't open the safe because the balls in the gym storage room aren't all there. Take the classroom keys hidden on the mats, go to the classes that didn't return them after PE, and collect the balls!|Classes with missing balls: 1, 3, 6 and 7
+64a7c [The Tree Ghost]| When the new term began, a girl with a strange potted plant transferred into Class 5. In class or at break, she did nothing but stare at that plant. One day a boy named Yeong-ho walked up to her quietly and asked her to put the plant away.
+64b7c The girl shrieked and slashed his arm with a craft knife. Furious, Yeong-ho took the disinfectant from the safe in the gym storage room and poured it over the plant. The girl stared as it withered.
+64c82 Then, screaming like a madwoman, she threw herself out of the window. Ever since, more and more people say they have seen the shadow of a huge tree in Class 5 at night.
+64cf4 [The Child Who Sits Facing Away]| One hot summer day, Mi-suk was doing a chemistry experiment when an earthquake struck, and her face was badly burned. She had always been shy and tender-hearted. In despair at her melted face, she took her own life.
+64df3 Since then, they say a ghost appears in the classroom late at night. It sits at a desk with its back to you, humming a strange song, and anyone who sees its hideous face is driven to death.
+64ef6 No one can say for sure that it is Mi-suk, but they say that if you play the song Mi-suk loved in life, it goes away quietly.
+64f2f [The Child Who Plays Alone]| During the Korean War, Y Girls' High School was a field hospital. Tents for refugees were put up in the yard behind it, and many came. Among them was a child with a strange air, who had lost both parents in the war and lived there alone.
+65032 But people kept away from the strange child, who always crouched alone behind the tents playing with marbles. One day a big bomb fell near the tents, and splinters flew at the refugees.
+65139 Luckily few were hurt. Only the child, hiding alone in a corner as always, was hit and died. Now they say a small child hides in the corners of the school at night and harms anyone who will not play. But if you do play along, it goes away quietly.
+65216 [The Ghost on the Ceiling]|In Class 10 there was a girl named Yeong-ju, with beautiful long straight hair. She had a secret she could tell no one: she was in love with Chae-min, a boy in the next class.
+65316 She was too shy to tell him, and her feelings grew and grew until they became an obsession. It got worse by the day. She even became obsessed with his scent of canola flowers. But Chae-min loved someone else and began to avoid her.
+65419 In her shock, she took her own life to make him see. Since then, some say that late at night in Class 10 they have seen someone hanging upside down from the ceiling with her long hair trailing down, weeping sadly.
+654aa She lost her sister in last year's accident, and the endless charm of that mysterious girl has captured me. She is the light of my life. Other guys seem to have wicked ideas about her too. Yes! It is a sin for anyone but me to think of her! She's mine! Only mine!
+655ac Today I changed the computer password in the audiovisual room to her birthday. Hehe... Does she know how I feel?
+655ea The Taegeuk Plate is a mirror used in Taoism, with a bronze mirror set in the middle. They say that if you fill it with energy, its light drives away evil spirits or destroys them. There was one on display in our library in Section 2.
+656ef The music teacher once used it to drive away a ghost on the ceiling of a 3rd floor classroom. But the Taegeuk Plate has disappeared, and no one knows where it went.
+65740 "Mr Kim, a boy called Yeong-cheol in Class 4 is handing out notes with wild stories. I took this one from another boy. Please read it and give him a warning."| Our principal is famous for his kindness.
+65839 But in the small counselling room inside his office, they say, there is a safe that holds a terrible secret. To open it you must get past two or three secret devices. Some say there is a device in the picture behind the principal's desk.
+65940 Others say they saw the blackboard in the inner room move by itself when no one was there. But strangest of all, the safe has no keyhole and no dial, only a rectangular slot. So, they say, no one can open it.
+659e8 Principal's office code
+659f4 [27 April]| The investigation is going well. I have not found the exact cause yet, but the energy of the land the school stands on seems to be stronger than we thought. I need more time.
+65aed [30 April]|This can't be... Something terrible has happened. How did it come to this... Why did she have to be there... And why did she have to die... What a senseless mistake. I had no choice but to start a fire, but clearing up will be difficult.
+65be7 [1 May]|I found out something even more shocking. There was one more student at the school that night. Did she see me? Did she see what I did and run? If not, why has she stopped coming to school? I am so confused, and my heart pounds so hard that I can't do anything.
+65c7f Hui-jeong, you said you're making a clay doll for the practical art exam, right? I'll write down how to do it.|How to|1. Knead the clay and shape it.|2. Dry it in a cool place and finish the shape.
+65d4b 3. Fire it in the electric kiln.|4. Put it in the fridge to cool it the first time.|5. Fire it in the electric kiln again.|6. Wash it with water to cool it a second time.|7. Done
+65dd4 Mrs Ahn, the tape of a "ghost voice" that is going around among the students was a prank. One student twisted the rubber belt of a cassette player the wrong way round to play it. It could upset sensitive students, so please be careful.
+65ed9 The boy claims that he only copied a tape he heard in the principal's office, one with a real ghost's voice.|*P.S. The belt of the player in the principal's office may be the wrong way round too. Please check.
+65f87 [The Secret of the Music Room]|This is a secret, but... They say you can hear a piano in the music room every night, when no one is there. And what's scarier, if you press the buttons of the telephone along with the piano, you can talk to a ghost.
+66061 Read this! I finally found a solution that melts wood! Now I can melt even the toughest wood in one go! I'll give a hint only to you, so try making it from the solutions in the supplies room.|A is lighter than B and does not mix with C. B is lighter than C and does not mix with A.
+66177 Solution weights| Although all solutions are liquids, each has its own weight, volume and mass. We took the 3 solutions used most in chemistry experiments and compared their weights.
+66225 Results| }Red solution: heaviest, blue solution: middle, clear solution: lightest{
+6627d [The Abandoned Baby]|Ji-yeong, known as the prettiest girl at Y High School, became pregnant by her boyfriend. She was so afraid that one night, when no one was around, she ended the pregnancy herself in the gloomy art supplies room.
+66377 After that day, they say, a baby appeared in the art room, crying for its mother. When Ji-yeong heard this, she could not bear the guilt and took her own life in front of the anatomical model in the biology lab.
+6647a But because of her sin she could not meet her baby even in death, and her soul was sealed somewhere in the school. To give the baby peace, you must put the mother's soul in a doll made from the energy of the earth and bring it to the baby.
+664f0 I came to this school about 2 years ago, after a sudden call from the principal. He begged me to come at once: something was wrong with the school's barrier. Yes. I am one of the feng shui masters who set up the barrier years ago to stop the strange events here.
+665f4 If word got out that our barrier had failed, it would badly stain the honour of our order. So I came here in secret as a music teacher to examine it. I began that very evening. To keep people away from the places where the barrier is set, I spread false ghost stories.
+666ff And when that was not enough, at night I had the school's bound spirit possess the janitor to stop anyone who came near. But... that day, that mistake... turned my whole life upside down... Yes... if only that girl had not come there that day...
+66807 An amulet fell by mistake, and she happened to be standing there and died... Stupid girl... The principal covered it up as a fire, so there was no great trouble, but damn it... I have no choice now. For the honour of our order I must get rid of the other girl too. Na-yeong... I think that was her name.
+66907 From the notice board at school I learned that So-yeong's birthday is 5 January. It's long past already, but what should I give her next year...
+6697d Sir, as you asked, I have hidden the spare key to the student department office on top of the bookcase in the faculty office.
+669d0 [The Soul Trapped in the Model]|They say that every night, when a baby starts to cry somewhere in the school, the biology lab door opens and the anatomical model walks by itself. Many say they have seen it roam the corridor, muttering "Where are you, my baby?"
+66ad2 So people think it has something to do with the ghost baby in the art room. Some say it is the student who abandoned that baby. But strangest of all, they say the secret to talking with the model is hidden in the piano in the music room.
+66bb9 The Marble Game| Take turns removing marbles. If you leave exactly one marble at the end, you win. Take as many as you like, then pass the turn. You may also pass without taking any. There is no limit to how many you take at once, but you may not take from more than one row.
+66cb3 }The {mobile version of the board game Blue Marble by Ssiat-sa. With over 3 million downloads, it is known as the pride of M&M Games. They say one of its developers took part in the secret White Day project.
+66d8b {Ntreev's best-known sports game, the golf game Pangya. A few years ago it started a golf craze in Korea. It cracked the }code {for success, and it is no exaggeration to say that Ntreev's strength began with it.
+66e3c {It topped every game chart within 2 months of opening, and it }is {still as famous as ever: the mobile version of the first person shooter Sudden Attack. Its graphics, with cute little characters, are truly lovely.
+66ef3 {A tycoon game with an unusual theme: cakes. Bake your very own cakes, sell }eight {or more, save up and make your shop grow. It is full of charming little pleasures.
+66f8c {A fully networked shooter that proudly showed what M&M Games can do. Then as now, nobody else had tried it, and it came as a real shock. Buy it with }four {friends and you will see.
+67035 {A crossword puzzle, a kind of game people have loved for ages. With its cute graphics and unique system, it still gets }five {stars from its fans.
+670e5 {The first sports game by M&M Games, with tennis as its unusual theme. It feels as if you swing the racket yourself. Out of }eight {games of its kind, its controls and action are rated the best.
+67188 Speed
+6718d Sound
+67194 Vibrate
+67199 Main menu
+671d0 1.Save data
+671e1 There is no saved game data.
+67200 This protects your saved game data (items, level, settings) when you change your number or phone, or have to delete the game and download it again. Press OK to go on.|(No data or call charges)
+672d9 Your saved game data will be sent to the server. Everything in the game will be stored on the server, and the game will be reset. Press OK to go on.|(No data or call charges)
+67393 If you start a new game, your old data will be deleted. (All items except coins you bought)|Start a new game?
+673fb You do not have enough coins. Buy more coins first.
+6742e ^Connect to the network and register your ranking.| |  {Call charges apply when you connect to the network.| Connect?
+67495 ^Connect to the network and save the amulet.| |  {Call charges apply when you connect to the network.| Connect?
+674fc 1. Yes
+67501 2. No
+6750a ^> Go to Game Zone| |  {Call charges apply when you connect to the network.| Connect?
+67555 ^> Send as a gift| |  {Call charges apply when you connect to the network.| Connect?
+675a0 ^> See events| |  {Call charges apply when you connect to the network.| Connect?
+675ed 1. Yes*
+675f3 New Game
+675fc Continue
+67605 School Shop
+6760e Ending Map
+67615 Start a new game.
+6762f Load your saved game.
+67649 Buy items.
+67667 See the ending pieces you have collected.
+6768b Change the game speed.
+676a3 Change the sound volume.
+676bd Turn vibration on or off.
+676d0 Manage your saved game data.
+676ef Speed
+676f4 Sound
+676fb Vibrate
+67700 Game data
+67711 Coffee x1
+6771a Ramen x1
+67721 Marker Pen x3
+6772e Memo Pad x1
+67737 Drink it to recover a little health.
+6775b Eat it to recover health.
+6777a Use it on a memo pad in the toilets to save.
+677aa Use it to save anywhere.
+677d8 Coffee x
+677e0 Ramen x
+677e6 Marker Pen x
+677f2 Memo Pad x
+677fa You bought a Canned Coffee.
+67813 You bought a Ramen.
+6782a You bought 3 Blue Marker Pens.
+67847 You bought a Memo Pad.
+67860 The Game
+67869 Controls
+67872 Network
+6787f Credits
+67888 How the game is played.
+678a2 What the keys do.
+678bf Ranking, buying coins and amulets.
+678f0 About the game and its makers.
+6790d ^> About White Day| |  {Without knowing why, you are locked in a school in the middle of the night.|  Together with one of 3 heroines, you must get out of it safely.
+679b4 ^> Playing 1/2| |  {You must get out of the school while avoiding the janitor who guards it and the ghosts.|  Use the right items in the right places to solve events.
+67a9e ^> Playing 2/2| |  {If you get stuck, look for hints in the memos you have found.|  In the toilets you can save the game with a marker pen.|  Your health can be GOOD, BAD or FATAL. When it is all gone, the game is over.
+67b4d ^> Items 1/2| |  {Using items|  Uses the item you chose. Items that restore health are used straight from the inventory.|  Combining items|  Combines two items to make a new one.
+67c03 ^> Items 2/2| |  {Splitting items|  Splits an item into 2 or more items.|  Removing items|  Used items are removed automatically.
+67c8a ^> Janitor and Radar 1/2| |  {A janitor patrols the school. If he sees you, he will chase and attack you. Hide in the dark quickly and you can escape his eyes.
+67d8b ^> Janitor and Radar 2/2| |  {If his attacks take all your health, the game is over.|  The radar in the middle of the screen shows how far away the janitor is.
+67de3 ^> School Ghost Stories| |  {Ghosts will get in your way. How to get rid of them is written in the school ghost stories you find in the school.
+67e5f ^> Endings and Ending Map| |  {There are many endings, depending on what you do. Each ending you finish gives you an ending piece. Collect all 8 pieces to see a hidden event.
+67f25 ^> Vending Machines| |  {Use 500 won coins to get items from the vending machines in the game. Coins you have put in are lost if you leave the lobby. The game is saved automatically when you buy 500 won coins in the network shop.
+68008 ^> In Rooms| |  {Keys 2, 4, 6, 8 (arrows): move cursor|  Key 5 (OK): confirm, examine, choose|  Key 0: torch ON/OFF
+68074 ^> In Corridors| |  {Key 2: forward|  Key 8 (arrow): back|  Key 5 (OK): enter room|  Key 4 (arrow): enter room|  Key 6 (arrow): enter room|  Key 0: turn around
+68110 ^> Shortcuts 1/2| |  {Key 1: previous item, menu tab left|  Key 3: next item, menu tab right|  Key 7: diary|  Key 9: phone|  Key *: items|  Key #: mini map
+681cd ^> Shortcuts 2/2| |  {Clear key: back, menu|  Call key: quick save (needs a Memo Pad)
+68223 ^> Ranking| |  {You can register the total time it took you to reach an ending over the network. Time counts even while you are not playing.
+682c5 ^> Buying Coins| |  {In the coin shop you can buy 500 won coins with real money.
+68328 ^> Buying Amulets| |  {With 500 won coins you can buy amulets as wallpaper for your phone.
+6840d ^> Rating
+68419 ^> Contact||^Developer: {M&M Games Co., Ltd.||^Service: {Ntreev Soft Co., Ltd.|^Help: {5456@service.ntreev.com|^Website: {http://www.whitedaymobile.com/
+684a0 ^> Music: Migung (The Labyrinth)||{Supervised by Hwang Byung-ki|National Orchestra of Korea, Artistic Director
+684d9 Buy Coins
+684e2 Ranking
+684eb Buy Amulets
+684f4 Connect to the network to buy coins.
+6851b Connect to the network to register your ranking.
+68542 Buy an amulet wallpaper with coins.
+68567 ^You can hold up to 999 coins.
+68593 Buy 2 coins. This costs 200 won in real money, plus call charges. Buy them?
+685ed Buy 5 coins. This costs 500 won in real money, plus call charges. Buy them?
+68647 Buy 12 coins. This costs 1000 won in real money, plus call charges. Buy them?
+686a3 Buy 25 coins. This costs 2000 won in real money, plus call charges. Buy them?
+686ff Buy 40 coins. This costs 3000 won in real money, plus call charges. Buy them?
+6875b X2       200 won
+6876a X5       500 won
+68779 X12      1000 won
+68789 X25      2000 won
+68799 X40      3000 won
+687a9 Wishes
+687b8 Money Luck
+687c3 Good Fortune
+687ca Great Luck
+687d5 Love
+687dc Clears obstacles away and grants your wish.
+68805 Brings luck with money and makes your wealth grow.
+68830 Protects you from losing what you own.
+68858 Carry it on the first day of spring and all will go well.
+6887d Said to win you the love of the one you like.
+688ac Safety
+688b7 University
+688c2 Butterfly
+688c9 Eight Gates
+688d4 Good People
+688df Good spirits protect you from accidents.
+68907 Brings success in exams.
+68937 Brings you together with a benefactor or a partner.
+68963 All goes well and your wishes come true.
+6898b Brings a peaceful home and many descendants.
+68a05 Game Zone
+68a0e Send Gift
+68a17 Events
+68a22 Connect to the network and go to Game Zone.
+68a4b Connect to send the game as a gift.
+68a72 Connect to the network and go to the events page.
+68b71 I only wanted to give her a little present...
+68b94 At her desk......
+68ba6 I was only going to leave the candy.....
+68bc3 B.u.t....
+68bd0 The school was swallowing me...
+68bfb A Labyrinth Named School
+68c0e 13 March, 10:00 PM|Yeondu High School, Main Building, Section 1
+68c3b To whoever is
+68c47 reading this:
+68c59 Cursed souls
+68c73 lay sleeping here.
+68c88 Souls full of sorrow
+68c99 drained the life around them,
+68cb3 and many people
+68cc9 were caught up in it.
+68cda So a barrier was set up,
+68ced made of 5 seals.
+68d07 But the barrier could not
+68d1a take in the earth's power,
+68d31 and instead it made
+68d49 that power flow backwards.
+68d5c Now there is
+68d68 not much time left.
+68d7f Soon nothing will
+68d8d hold them back.
+68da4 reading this:
+68db7 Before the barrier runs wild,
+68dcc you must destroy the seals.
+68de2 Yes
+68de7 Come on in
+68df5 Not long now
+68e06 That's the way
+68e17 Yes, just a little more
+68e26 Hehe
+68e2c Checking for saved data. Please wait a moment. (No data or call charges)
+68e94 Saving your data to the server. (No data or call charges)
+68edc The connection to the server is poor.|Please try again later.
+68f24 Loading your data from the server. (No data or call charges)
+68f70 There is no data on the server. Press OK to go on with the game.
+68fc0 There is saved data on the server. Load it?|(No data or call charges)
+69020 Saving your data to the server. (No data or call charges)
+69068 Error in the server or the save file.|Please try again later.
+690b0 Your data has been saved safely. Download the game again to get your data back and keep your settings. Thank you for playing. Press OK to quit.
+69178 Error in the server or the saved data.|Please try again later.
+691c4 Your data has been saved safely. Download the game again to get your data back and keep your settings. Thank you for playing. Press OK to quit.
+69290 {You have reached this month's limit, so the coins could not be bought. Please try again later.
+692dc {You have reached today's limit, so the coins could not be bought. Please try again later.
+69328 Registration failed. Press OK to quit the game.
+6936c Done. Press OK to go on with the game.
+693b4 Your 7 day open beta has ended.$To keep playing, please join a plan with free data and try again.$$1.Next
+69454 The free open beta of this game has ended.$The game now has to be paid for. You can go on playing once you have paid.$$1.Next
+694f8 Your free 7 day open beta has ended.$The game now has to be paid for. Join a paid plan to go on playing.$$1.Next
+69588 You have no data plan.$You need a data plan to play network games.$$1.Next
+69600 The time you paid for has ended.$To go on playing, you need to pay again.$Choose for how long.$$1.Next
+69684 You need to buy a data plan to play this game.$$1.Next

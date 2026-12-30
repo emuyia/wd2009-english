@@ -1,0 +1,230 @@
+421 How much time had passed?
+422 Somehow, I could no longer sense the janitor in the lobby.
+423 What happened?
+424 Unable to contain my curiosity, I opened the toilet door and peered out.
+425 What... on earth...
+426 Out in the lobby, the janitor lay unconscious on the floor.
+427 Beside him lay a fluorescent light that should have been up on the ceiling.
+428 Did the earthquake knock the light down?
+429 Anyway... I'd better run before the janitor wakes up.
+430 I heaved open the central door, unlocked by the }Water Amulet`.
+431 Phew... Can I finally cross over to }Section 2{...
+432 Beyond the }central door` I could see a passage, and nothing but darkness.
+433 But where did everyone go...
+434 Is it all right to go on by myself?
+435 I stood at the door for a long while, but in the end I had no choice but to move on.
+436 They'll catch up with me...
+437 I told myself, and slowly walked through the central door.
+438 Just as I was about to go into the night duty room, the faculty office door flew open and Seong-a appeared.
+439 Hey! You! Where have you been?!
+440 You coward! You came over to Section 2 without a word, just to get out by yourself?
+441 Seong-a had appeared out of nowhere and was shouting at me. I was completely bewildered.
+442 It's not like that, Seong-a... I...
+443 Forget it!
+444 As always, Seong-a did just as she pleased, and there was no dealing with her.
+445 I've been wondering for a while. You! Why did you really come to school tonight?
+446 Candy? What candy?
+447 Seong-a looked baffled by my answer.
+448 Then something seemed to dawn on her, and her eyes went wide.
+449 You... don't tell me you seriously came to leave White Day candy on So-yeong's desk?
+450 Seeing that I could not answer, Seong-a burst out laughing.
+451 Ahahaha!
+452 Sorry, sorry... I didn't know there were still romantics like you around. Hahaha!
+453 You're a funny one, you know that?
+454 I tried to ignore her, but she had hurt my feelings, and I looked for something to throw back at her.
+455 What about you? What are you doing at school at this hour?
+456 Seong-a, who had been laughing all this time, suddenly turned serious.
+457 I got a phone call. From Ji-hyeon... She said she had a favour to ask.
+458 From Ji-hyeon?
+459 Yes. She wanted me to help her look into something.
+460 Wait a minute... Something's not right...
+461 Seong-a's words gave me a strange sense that something did not fit.
+462 Faint laughter came from behind the door at the back of the faculty office.
+463 Shh... Do you hear that?
+464 The sudden laughter made us both freeze.
+465 (Kyaaa~!)
+466 Seong-a could not take any more. She screamed and ran out of the faculty office.
+467 Seong-a!
+468 I was worried as I watched Seong-a run, but I was also curious about the night duty room.
+469 What should I do?
+470 My answer made Seong-a even angrier, and she shouted at me.
+471 What is wrong with you?!
+472 Hey! How can you say that?!
+473 No... I didn't mean...
+474 Forget it!! *sigh*... My mistake for expecting anything from you, even for a moment.
+475 The scornful look on Seong-a's face was making me angry again.
+476 Seong-a answered, still with that scornful look on her face.
+477 So you won't answer me, but I have to answer you?
+478 That's...
+479 Seong-a sighed when she saw I was lost for words.
+480 I got a phone call. From Ji-hyeon.
+481 From Ji-hyeon?
+482 Yes. She said she had to look into something at school and asked me to come along.
+483 With that, Seong-a closed her mouth.
+484 Something's... not right...
+485 You heard it too, didn't you? The ghost!
+486 Seong-a was catching her breath in front of the lost property room, but her voice was still agitated.
+487 I'm sure of it... So-yeong called up her sister, and they're plotting something...
+488 Seong-a's obsession with So-yeong was showing in her face again.
+489 Seong-a looked shaken by my words.
+490 Me, obsessed with So-yeong?! What are you talking about?
+491 You keep saying So-yeong summoned a ghost, that she's plotting something with her dead sister...
+492 How can you say that after what you've seen with your own eyes? Well?
+493 Don't tell me you're in on it too!
+494 Seong-a lashed out wildly, and I waved my hands in denial.
+495 Suddenly someone emerged from the darkness around the corner of the corridor.
+496 ???: Seong-a?
+497 `Ji-hyeon!
+498 Ji-hyeon walked up slowly. She looked exhausted.
+499 Where have you been?! I looked all over for you.
+500 This school is like a maze... I hear someone and go to look, but there's nobody there...
+501 The janitor's prowling around the 2nd floor... I couldn't get down...
+502 Ji-hyeon looked as if she might collapse at any moment.
+503 But Ji-hyeon, what did you want to find out? Why did you ring me to come to school at this hour?
+504 I had been wondering the same thing, so I looked at Ji-hyeon.
+505 But Ji-hyeon was the one who looked puzzled.
+506 What do you mean... Seong-a, you're the one who rang me to meet at school tonight.
+507 What? What are you talking about?!
+508 I'm sure I got a call from you...
+509 Ji-hyeon and Seong-a could only stare at each other in shock.
+510 As I watched the two of them, that sense of something wrong grew even stronger.
+511 That's it! I can't take any more!
+512 Hey, you!
+513 Ji-hyeon and I will go down and see if the janitor's there. You go and look for a map or something in the faculty office.
+514 With that, Seong-a took Ji-hyeon's hand and walked off down the corridor.
+515 As I spoke, I took Seong-a's trembling hand.
+516 Seong-a was too surprised to finish her sentence.
+517 Wh... what are you doing?!
+518 That was what she said, but it was plain that she was flustered.
+519 But Seong-a soon pulled her hand away and spoke as if nothing had happened.
+520 I only said it because So-yeong can't get over her sister's death...
+521 But Ji-hyeon, what did you want to find out? Why did you ring me to come to school at this hour?
+522 I had been wondering the same thing, so I looked at Ji-hyeon.
+523 A musty stench hit me as I entered the night duty room.
+524 Ugh... People eat and sleep in here. It reeks of old bachelor.
+525 I'd better open a window or something.
+526 Get away from me!!
+527 {Huff... huff... Is it gone?
+528 Kyaaa~!
+529 In the night duty room, I saw So-yeong screaming at a deathly pale schoolgirl.
+530 She flinched when I came near, but soon calmed down.
+531 Yes... I'm okay now...
+532 But what are you doing here?
+533 Well... after we split up I looked for a way out and got to the faculty office. I heard someone coming, so I hid in here...
+534 And then... suddenly... that thing...
+535 So-yeong was still trembling slightly from the shock.
+536 Did you find a way out?
+537 Oh... The doors in Section 1 are all locked...
+538 Maybe there's a way out in the 1st floor lobby of Section 2?
+539 I see... You know, I was too scared to notice before, but... that ghost...
+540 I think it kept pointing at something.
+541 Pointing? Where?
+542 Yes... over there...
+543 So-yeong pointed to a small blackboard on the wall of the night duty room.
+544 On the blackboard were some Chinese characters whose meaning I did not know.
+545 Why was it pointing at this...
+546 Then something flashed through my mind.
+547 In the faculty office I saw a note. It said the hint for the }lock on the principal's office{ is in the }night duty room{...
+548 If this is that hint, maybe the ghost wants us to go to the principal's office?
+549 So-yeong fell into thought, with a very serious look on her face.
+550 All right. There's no guarantee the door will be open on the 1st floor either...
+551 Oh, those Chinese characters, the hint... Have another look at them, just in case.
+552 Ah... wait a moment...
+553 As we walked down the corridor, So-yeong leaned on the wall and retched.
+554 So-yeong... are you okay?
+555 Yes... just a little dizzy... I've been running around all night...
+556 Hmm... The corridor's dangerous with the janitor about, so let's go in there and rest for a bit.
+557 The faculty lounge should be a little safer.
+558 So-yeong seemed to hesitate, but soon she answered.
+559 Okay... let's do that.
+560 So we went through the student department office and into the faculty lounge.
+561 In the faculty lounge, So-yeong moved over to the sofa.
+562 I just stood there and watched her.
+563 What are you staring at?
+564 So-yeong seemed to flinch a little at my answer.
+565 Sorry... So much has happened today... I think I'm on edge...
+566 It's okay... I'm really tired too...
+567 Anyway, teachers are so selfish... They only think of themselves...
+568 Just look at this place... Is there anywhere like this for students in the whole building?
+569 It was the same when my sister died...
+570 They didn't care how she died. All they worried about was the school's name... They just hushed it up...
+571 I can't forgive them...
+572 There was a coldness in So-yeong's eyes that I had never seen before.
+573 Ah... I'm thirsty... Do you have anything to drink?
+574 Have you always been this timid? And you call yourself a man...
+575 There was contempt in So-yeong's eyes as she said it.
+576 Are you making fun of me?
+577 Oh... I've got a can of coffee. Do you want that?
+578 Yes, please. That would be lovely.
+579 Sure. Here you go.
+580 I said, and handed So-yeong the canned coffee. [Used Canned Coffee]
+581 (Gulp gulp)
+582 Thank you. I feel alive again.
+583 So-yeong smiled and handed back the can.
+584 Seeing So-yeong's bright smile, I felt all my tiredness melt away.
+585 But that used up one canned coffee.
+586 I hurriedly searched my bag, but I could not find anything to drink.
+587 Sorry... I don't have anything...
+588 So-yeong gave me a cold look.
+589 Never mind... then...
+590 For a while there was nothing but silence between us.
+591 It was late one evening... Yes, the night of the fire at school...
+592 So-yeong began to speak, thinking back to the past.
+593 My sister went out that night. She said she was going to look into something at school with a friend.
+594 And not long after, she came home...
+595 But from that day on, she stopped going to school. She shut herself in her room and wouldn't come out...
+596 Every night I could hear noises from her room, as if she was fighting with someone...
+597 Then one night... she got a phone call and went out, and she never came back... She still hasn't...
+598 So-yeong's eyes wavered as she spoke.
+599 So-yeong...
+600 Suddenly a girl's piercing scream came from beyond the lounge wall.
+601 Isn't that... Ji-hyeon's voice?
+602 I heard it too. I think it came from the corridor by the library.
+603 Without another word, we ran through the student department office and out into the corridor.
+604 Outside, we saw Ji-hyeon flee into the library with the janitor right behind her.
+605 The janitor was pounding on the library door, letting out that evil laugh of his.
+606 So-yeong looked at me and asked nervously.
+607 I can hear keys. The janitor must be standing guard in front of the library...
+608 Maybe there's another way into the library?
+609 Then So-yeong suddenly spoke with urgency.
+610 You have a map, don't you? Let me see it.
+611 Puzzled, I handed So-yeong the map.
+612 So-yeong studied the map, and soon her face lit up.
+613 Look at this map! It says this wall is right next to the library!
+614 So-yeong handed the map back to me and touched the wall.
+615 This wall! We might be able to get to the other side through this wall!
+616 I see! Then let's break it down and save Ji-hyeon!
+617 But So-yeong answered with a gloomy face.
+618 If we just smash it, it'll make a lot of noise and the janitor might come after us.
+619 I nodded at So-yeong's words.
+620 Hmm... Isn't there some way to break down that wall without making a sound?
+621 I don't see anything here. You go and check if there's something useful somewhere else.
+622 But... the janitor's out there...
+623 I hesitated, frightened, and So-yeong almost shouted at me.
+624 You might be okay if you keep close to the wall. There's no time, hurry!
+625 All the while, the janitor was pounding on the library door as if he meant to smash it.
+626 That door won't hold much longer! Run!
+627 Okay! I'm going.
+628 I put the }tape` from the safe into the }cassette player`. Through the static came some strange sounds.
+629 ???: !em pleh esaelP ..hguoc ..hguoC
+630 ???: !moor ce emoh eht s'tI !eriF
+631 ???: em pleh esaelP ..hguoc ..hguoC
+632 ???: ?ereht enoyna sI !eriF
+633 (Kyaaa!)
+634 (Click)
+635 With a click, the cassette player stopped.
+636 That's... the voice I heard on the faculty office telephone...
+637 A nameless dread washed over me again.
+638 Should I listen to it again?
+639 I pressed the play button to hear it more clearly, but the cassette player would not start.
+640 Huh... What's wrong with it?
+641 I turned the cassette player this way and that until I found the reason it had stopped.
+642 Oh no... The belt has snapped...
+643 When I opened the front cover, I saw that the drive belt was broken and only the motor was turning.
+644 Oh well... I'll take the tape, at least.
+645 I reached out to pull the tape from the cassette player with the broken belt.
+646 Who's there?!
+647 Suddenly the counsellor's office door burst open and the janitor stormed in.
+648 {Uh... uh... uh...
+649 I was so scared that I could only back away without a word.
+650 `With a blood-curdling laugh, the janitor slowly walked towards me.
