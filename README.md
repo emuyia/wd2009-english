@@ -4,7 +4,9 @@ Saves work across the original Korean and English patched versions.
 
 ## Applying the patch
 
-Unpack the patch and run:
+Visit the online patcher [here](https://www.junes.website/goodies/wd2009-english), and upload your copy of the game zip.
+
+Alternatively, unpack the patch and run:
 
 ```bash
 python3 patcher.py game.zip
