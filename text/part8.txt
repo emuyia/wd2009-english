@@ -51,7 +51,7 @@
 1512 Got the game {Pangya
 1513 [Hint for the safe combination]
 1514 The digits are the numbers of }baseballs, volleyballs, basketballs and footballs`, in that order.
-1515 In the 4 baskets are }1 baseball, 2 basketballs, 3 volleyballs and 1 football`.
+1515 The 4 baskets hold }1 baseball, 2 basketballs, 3 volleyballs and 1 football`.
 1516 There seems to be something on top of the mats, but I cannot reach it.
 1517 I cannot reach the top of the mats.
 1518 There does not seem to be anything else useful.
