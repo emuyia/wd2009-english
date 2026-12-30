@@ -9,6 +9,8 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent.parent / "src"
 DATA_BASE = 0x01001000
 HOOKS = {0x46A0: "text_convert", 0x4F90: "text_draw", 0x5014: "text_type"}
+POPUP_HOOKS = {0x1DEEC: "popup_fill", 0x1DCDA: "popup_frame", 0x4F90: "popup_text"}
+POPUPS = (0x6018, 0x6176), (0x30E4E, 0x30F96), (0x4AEE8, 0x4B074)  # scripts and both vending machines
 BASE52 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
 
 R_ARM_ABS32 = 2
@@ -21,7 +23,9 @@ def patch_program(sections, strings, widths):
     long_strings, tiny = replace_strings(text, strings)
     base = len(text) + 3 & ~3
     code, symbols, pointers = compile_code(base, widths, long_strings)
-    redirect_calls(text, {old: symbols[new] for old, new in HOOKS.items()})
+    for start, end in POPUPS:
+        redirect_calls(text, {old: symbols[new] for old, new in POPUP_HOOKS.items()}, start, end)
+    redirect_calls(text, {old: symbols[new] for old, new in HOOKS.items()}, 0, len(text))
     widen_key_hints(text)
     widen_door_plate(text)
     text += bytes(base - len(text)) + code
@@ -130,9 +134,9 @@ def read_elf(elf):
     return code, symbols, sorted(pointers)
 
 
-def redirect_calls(text, targets):
+def redirect_calls(text, targets, start, end):
     """Changes every Thumb BL to one of the old functions to call its replacement."""
-    for address in range(0, len(text) - 3, 2):
+    for address in range(start, end - 3, 2):
         high, low = struct.unpack_from("<HH", text, address)
         if high >> 11 != 0x1E or low >> 11 != 0x1F:
             continue

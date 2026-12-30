@@ -6,6 +6,9 @@
 #define GLYPH_HEIGHT 11
 #define LETTERS_PER_FRAME 6
 #define MAX_LENGTH 510
+#define POPUP_WIDTH 146 // of its text
+#define POPUP_WIDER 5 // on each side than the original
+#define POPUP_TALLER 4
 
 enum {
     ALIGN_CENTRE = 0x01,
@@ -28,6 +31,8 @@ extern Picture g_letters;
 extern int g_hangul_count;
 extern const uint32_t g_hangul[];
 void game_blit(int *screen, Picture p, int x, int y, int sx, int sy, int w, int h);
+void game_fill(int *screen, int x, int y, int w, int h);
+void game_frame(int *screen, int x, int y, int w, int h);
 void game_colour(int r, int g, int b);
 void game_draw(int *screen, uint16_t **text, int size, int x, int y, int colour);
 
@@ -192,4 +197,27 @@ void text_type(int *screen, uint16_t **text, int size, int x, int y, int flags)
     g_shown += LETTERS_PER_FRAME;
     if (g_shown > g_length) g_shown = g_length;
     draw(screen, text, size, x, y, flags);
+}
+
+// The box for new items, in the middle of the screen
+void popup_fill(int *screen, int x, int y, int w, int h)
+{
+    game_fill(screen, x - POPUP_WIDER, y - POPUP_TALLER, w + 2 * POPUP_WIDER, h + 2 * POPUP_TALLER);
+}
+
+void popup_frame(int *screen, int x, int y, int w, int h)
+{
+    game_frame(screen, x - POPUP_WIDER, y - POPUP_TALLER, w + 2 * POPUP_WIDER, h + 2 * POPUP_TALLER);
+}
+
+// Long names go on a second line
+void popup_text(int *screen, uint16_t **text, int size, int x, int y, int flags)
+{
+    int left = g_left, right = g_right, end, used;
+    g_left = flags & USE_X ? x : (g_screen_width - POPUP_WIDTH) / 2;
+    g_right = (g_screen_width + POPUP_WIDTH) / 2;
+    if (next_line(*text, 0, g_length, g_right - g_left, &end, &used) < g_length) y -= LINE_HEIGHT / 2;
+    text_draw(screen, text, size, x, y, flags);
+    g_left = left;
+    g_right = right;
 }

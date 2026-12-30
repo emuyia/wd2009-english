@@ -10,7 +10,7 @@ import zipfile
 import zlib
 from pathlib import Path
 
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 NAME = "whiteday2009-skt-1.0.5-english"
 
 DAF_SHA256 = "bb06c08486ea31876bd156cc1e18a08db3c7ef8347050f34361a21c3c677f5f4"
