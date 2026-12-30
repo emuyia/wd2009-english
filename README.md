@@ -9,14 +9,3 @@ Unpack the patch and run:
 ```bash
 python3 patcher.py game.zip
 ```
-
-## Building the patch
-
-```bash
-python3 build.py game.zip
-```
-
-Requirements:
-
-- **Pillow** (`pip install pillow`)
-- **An ARM compiler**, `arm-none-eabi-gcc`. It comes with devkitARM, or as the package `arm-none-eabi-gcc-cs` on Fedora, `gcc-arm-none-eabi` on Debian and Ubuntu, or `arm-none-eabi-gcc` in Homebrew.
