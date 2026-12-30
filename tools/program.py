@@ -180,22 +180,20 @@ def widen_door_plate(text):
 # is the type, the low nibble the start of the distance:
 #   bits 0-1    0: distance 0-15, 1: distance 16-31, 2: one more byte, 3: two more bytes
 #   bit 2       points to data instead of text
-#   bit 3       relative, followed by three bytes
+#   bit 3       relative, distance continues in the next three bytes
 
 def last_relocation(stream):
     address = i = 0
     while i < len(stream):
         kind, distance = stream[i] >> 4, stream[i] & 15
         i += 1
-        if kind & 3 == 1:
+        if kind in (1, 5):
             distance += 16
-        elif kind & 3:
-            extra = (kind & 3) - 1
+        else:
+            extra = 3 if kind & 8 else max((kind & 3) - 1, 0)
             distance = distance << 8 * extra | int.from_bytes(stream[i:i + extra], "big")
             i += extra
         address += distance
-        if kind & 8:
-            i += 3
     return address
 
 
